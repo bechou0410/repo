@@ -7,17 +7,17 @@ Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Median alpha cho nhom thu (rootless va roothide).
 MD5Sum:
- 519915bf5eff342fcc1da4e557f2a0fe 4197 Packages
- f410e45e0e96478cca52731d118162ea 1070 Packages.gz
- 4061be9a8826c645e5890580688a3946 1298 Packages.bz2
- 9d9ccabdd793196d09ea1648f9ebcdb2 1052 Packages.xz
+ f7b12f1b826b247c13b204eea0c74e33 5583 Packages
+ ff058e418e3860699cac19f8ea8cc391 1284 Packages.gz
+ 79ef414c4593da879e00e5cf822f3a77 1480 Packages.bz2
+ 5a005bfacdf9208db5d76c69266f1807 1232 Packages.xz
 SHA1:
- df126ee27a539f95e8847aae549d0ff8c5d1f796 4197 Packages
- 110af5d432c4c3241eeaba2aafa3d251424326a1 1070 Packages.gz
- 7eba34ea06afd6ca346db53a22a18bc7a986b889 1298 Packages.bz2
- 5b7c8f733eb02a8ea24952c0592c7228d6005925 1052 Packages.xz
+ a08eca26eca22778e2f5fa1d228b77365a6efe06 5583 Packages
+ ddee81bed116b2479e8f361f6fb507f6f7f05ac1 1284 Packages.gz
+ ad1b2337b689df28f974f92c25bded9fc0be4cb1 1480 Packages.bz2
+ 452b1974468ed884b030ff6c97310f7b5d2ab613 1232 Packages.xz
 SHA256:
- f24895772f78efdd94b88bda8dccec13c7b7fb49c9ee25a83512860abb2b1eb7 4197 Packages
- ee1a8efc55f63cbb17eef0609ed0491bf1c3363a260734deea75b08b1d4e8ad5 1070 Packages.gz
- 73fddff5c20db03cabc743655bf033fc42a658625a6e83e869e768760e407b9c 1298 Packages.bz2
- b3879eb3c2ac8cbdf956f211e806ffb1855c75aab312f984127e8e8ac38be476 1052 Packages.xz
+ c35a0a7765f034a89a8471acc3ede918adde92ac2e62d1a47cd452146ba8ae46 5583 Packages
+ e1f9ea50d0c97f852ef64eecea1357f2de4adfe4fc4991654a3c9d59af765816 1284 Packages.gz
+ 123d201af97600e59915c8fb8df008c5715f889d771afaf162e25961037cf2d7 1480 Packages.bz2
+ 8fcf8db91745e2f91802a119c0aa2fe8c260458c50aa3af016d1cb3862fb7aab 1232 Packages.xz
