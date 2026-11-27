@@ -9,15 +9,15 @@ Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceload
 Conflicts: org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
 Replaces: org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
 Architecture: iphoneos-arm64
-Version: 0.2.6~beta1
+Version: 0.2.6~beta2
 Installed-Size: 5832
 SileoDepiction: https://repo.bechou.dev/le-traffic/depiction.json
 Icon: https://repo.bechou.dev/le-traffic/media/icon.png
-Filename: pool/dev.bechou.le_0.2.6~beta1_iphoneos-arm64.deb
-Size: 1842182
-MD5sum: 8c5c89e294ee9b7a649e1a195ee374c4
-SHA1: d04afc24b2b08478b8dde5fa00bb4a04b20897f2
-SHA256: 9d9da6ec6840a33e809970a30b74b418d7b31414c3b9f740302c4a215586279d
+Filename: pool/dev.bechou.le_0.2.6~beta2_iphoneos-arm64.deb
+Size: 1848440
+MD5sum: ba972045fa61237d39801ca4776dfa40
+SHA1: 8886c26e634c2c5bea054627ca0ff587f2c4972d
+SHA256: fe44edd39df6d3f823f7fbfc2a81be9f35ced00ea4278a8849e2d72371ac5162
 
 Package: dev.bechou.le
 Name: Lề
@@ -30,12 +30,12 @@ Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceload
 Conflicts: org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
 Replaces: org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
 Architecture: iphoneos-arm64e
-Version: 0.2.6~beta1
+Version: 0.2.6~beta2
 Installed-Size: 5832
 SileoDepiction: https://repo.bechou.dev/le-traffic/depiction.json
 Icon: https://repo.bechou.dev/le-traffic/media/icon.png
-Filename: pool/dev.bechou.le_0.2.6~beta1_iphoneos-arm64e.deb
-Size: 1842102
-MD5sum: 95eb176fad61069df9276464945a37cd
-SHA1: 3d7be76b66cf3aef13ff1afc7fa9596f392da43d
-SHA256: 073a0756643d160413d560144451154b8b46573baa1c9e2ead737dbf3b72e213
+Filename: pool/dev.bechou.le_0.2.6~beta2_iphoneos-arm64e.deb
+Size: 1848346
+MD5sum: 027fe9412522d7a472e4a4a0a1b01f30
+SHA1: 06003437f9bfd04fc76fd9bbc4125d8a1f583d0b
+SHA256: 52dd7d26791fe97f14f872050ea9c12c82acf5d008c3c776f79a7fb081cedb40
