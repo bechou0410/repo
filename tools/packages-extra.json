@@ -2,5 +2,9 @@
   "dev.bechou.le": {
     "SileoDepiction": "https://repo.bechou.dev/le-traffic/depiction.json",
     "Icon": "https://repo.bechou.dev/le-traffic/media/icon.png"
+  },
+  "dev.bechou.median.direct": {
+    "SileoDepiction": "https://repo.bechou.dev/depictions/dev.bechou.median.direct/sileo.json",
+    "Icon": "https://repo.bechou.dev/assets/median/icon.png"
   }
 }

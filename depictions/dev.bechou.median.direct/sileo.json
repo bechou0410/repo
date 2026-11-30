@@ -1,0 +1,106 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://repo.bechou.dev/assets/median/header.jpg",
+  "tintColor": "#136C5B",
+  "tabs": [
+    {
+      "tabname": "Chi tiết",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "**CarPlay đa khung cho iPhone.** Median biến màn hình xe thành không gian chia 2 hoặc 3 khung toàn chiều cao cho iPhone jailbreak iOS 15–18 (rootless `arm64` và roothide `arm64e`).\n\n- **Sidebar kính mờ Liquid Glass:** Xem trước trực tiếp các khung đang mở, đổi tỉ lệ 1 chạm, đảo vị trí khung, ẩn/hiện Dock và chỉnh DPI ngay trên màn hình xe.\n- **Chia 2 & 3 khung mượt mà:** Mở song song Apple Maps, Apple Music, Spotify, Thời tiết hoặc ứng dụng iPhone đầy đủ theo tỉ lệ kéo thả mượt bằng một ngón tay.\n- **Dynamic Island nổi:** Hiển thị bìa nhạc, sóng âm 6 cột và nút phát gọn gàng ở viền trên ngay cả khi giữ thanh Dock gốc.\n- **Độ sắc nét DPI theo từng xe:** Nhớ riêng mức DPI và bố cục cho từng đầu xe kèm thanh tự hoàn tác an toàn 15 giây.\n- **Riêng tư 1 chạm & đồng bộ Lề:** Che mờ tức thì khung cá nhân mà vẫn giữ rõ bản đồ dẫn đường; tự chừa vùng hiển thị an toàn cho bong bóng cảnh báo tốc độ của Lề.\n\n**Dùng thử 7 ngày Pro miễn phí** — tự chuyển về bản Lite miễn phí sau 7 ngày, không cần thẻ. Mua mã kích hoạt Pro trọn đời (`199.000đ` VietQR) hoặc lô đại lý CarPlay Box tại [median.bechou.dev](https://median.bechou.dev/).\n\n*Quyền riêng tư: kích hoạt chỉ gửi mã băm thiết bị qua HTTPS tới `license.bechou.dev`; không lưu trữ hay theo dõi dữ liệu cá nhân.*",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 10,
+          "itemSize": "{256, 144}",
+          "screenshots": [
+            {
+              "url": "https://repo.bechou.dev/assets/median/shot-sidebar.jpg",
+              "accessibilityText": "Sidebar kính mờ Liquid Glass với xem trước trực tiếp và nút đổi tỉ lệ 1 chạm"
+            },
+            {
+              "url": "https://repo.bechou.dev/assets/median/shot-2pane.jpg",
+              "accessibilityText": "Chia 2 khung toàn màn hình ẩn Dock: Bản đồ Đà Nẵng và Apple Music"
+            },
+            {
+              "url": "https://repo.bechou.dev/assets/median/shot-island.jpg",
+              "accessibilityText": "Dynamic Island nổi hiển thị nhạc đang phát trên nền Bản đồ và Spotify"
+            },
+            {
+              "url": "https://repo.bechou.dev/assets/median/shot-3pane.jpg",
+              "accessibilityText": "Chia 3 cột cân đối không cắt chữ: Bản đồ, Nhạc và Thời tiết"
+            },
+            {
+              "url": "https://repo.bechou.dev/assets/median/shot-weather.jpg",
+              "accessibilityText": "Bản đồ song song ứng dụng Thời tiết iPhone đầy đủ dự báo"
+            },
+            {
+              "url": "https://repo.bechou.dev/assets/median/shot-dpi85.jpg",
+              "accessibilityText": "Độ sắc nét DPI 85% kèm thanh tự hoàn tác an toàn 15 giây"
+            },
+            {
+              "url": "https://repo.bechou.dev/assets/median/shot-privacy.jpg",
+              "accessibilityText": "Chế độ Riêng tư 1 chạm làm mờ khung cá nhân và giữ rõ bản đồ"
+            }
+          ]
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "iOS",
+          "text": "15 đến 18, rootless (arm64) & roothide (arm64e)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Bản quyền",
+          "text": "Dùng thử 7 ngày Pro · Nâng cấp 199.000đ"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Xung đột",
+          "text": "dev.bechou.median (bản Havoc)"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Trang chủ & Mua Median Pro",
+          "action": "https://median.bechou.dev/",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Cổng Đại lý CarPlay Box",
+          "action": "https://median.bechou.dev/dealer/",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "tabname": "Thay đổi",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Phiên bản chính thức 1.0.0 (kênh Direct):** hỗ trợ dùng thử 7 ngày Pro đầy đủ, kích hoạt 1 chạm bằng mã `MDN-XXXX-XXXX-XXXX` từ `median.bechou.dev`, và tự chuyển về bản Lite miễn phí khi hết hạn.\n- **Sidebar kính mờ Liquid Glass:** xem trước trực tiếp bố cục đang mở, đổi tỉ lệ 1 chạm, đảo vị trí khung, bật/tắt Dock và chỉnh cỡ hiển thị DPI.\n- **Dynamic Island nổi 2.0:** bìa nhạc, sóng âm 6 cột và nút điều khiển nhanh trên thanh trên cùng.\n- **Tối ưu hiển thị & nhiệt độ:** hiển thị chuẩn `°C / °F` theo cài đặt vùng, tự căn khung cho ứng dụng iPhone trên CarPlay, nhớ DPI từng xe kèm tự hoàn tác 15 giây, Chế độ Box chống quá nhiệt và chế độ Riêng tư 1 chạm.\n- Đóng gói đầy đủ cho cả **rootless (`arm64`)** và **roothide (`arm64e`)**."
+        }
+      ]
+    }
+  ]
+}
