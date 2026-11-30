@@ -42,7 +42,7 @@ SHA256: a0e31083d8685958ba8fc07b4e0e3b6cf815c452a595f78e0cc269375539516d
 
 Package: dev.bechou.median.direct
 Name: Median
-Version: 1.0.0
+Version: 1.1.0
 Architecture: iphoneos-arm64
 Description: CarPlay split-screen workspace with 2 or 3 panes, custom display DPI scaling, per-car profiles, thermal protection, and privacy mode. Hardware-verified on iOS 18.4-18.6.2 (Dopamine-roothide); other iOS 15+ builds use runtime method audit with automatic safe fallback. Try the 7-day free Pro trial before purchasing. Privacy: activation transmits only a hashed device ID over HTTPS (and transient UDID if verifying a Havoc purchase); no personal data is stored or tracked.
 Homepage: https://median.bechou.dev
@@ -53,16 +53,16 @@ Author: bechou
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Conflicts: dev.bechou.median
-Installed-Size: 8964
-Filename: pool/dev.bechou.median.direct_1.0.0_iphoneos-arm64.deb
-Size: 3288524
-MD5sum: ec3d9341a664c6cea41a61b3969516d7
-SHA1: 0f85a084bd5c04a717940c10d6d984abdba2001f
-SHA256: 0b274c34056ccd2bac6daa8afbb8534def4696a267bc64be04fca986854baf5b
+Installed-Size: 9744
+Filename: pool/dev.bechou.median.direct_1.1.0_iphoneos-arm64.deb
+Size: 3624844
+MD5sum: a244f8d570d2d36845a97ad257d04fd5
+SHA1: 44f81eb83ef2277785f2f37776676d0d8b1fea8a
+SHA256: 205a93ac3028f13d12e5e7a33e3c9195683af926f1f3c41f7c0f87273603704d
 
 Package: dev.bechou.median.direct
 Name: Median
-Version: 1.0.0
+Version: 1.1.0
 Architecture: iphoneos-arm64e
 Description: CarPlay split-screen workspace with 2 or 3 panes, custom display DPI scaling, per-car profiles, thermal protection, and privacy mode. Hardware-verified on iOS 18.4-18.6.2 (Dopamine-roothide); other iOS 15+ builds use runtime method audit with automatic safe fallback. Try the 7-day free Pro trial before purchasing. Privacy: activation transmits only a hashed device ID over HTTPS (and transient UDID if verifying a Havoc purchase); no personal data is stored or tracked.
 Homepage: https://median.bechou.dev
@@ -73,9 +73,9 @@ Author: bechou
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Conflicts: dev.bechou.median
-Installed-Size: 8964
-Filename: pool/dev.bechou.median.direct_1.0.0_iphoneos-arm64e.deb
-Size: 3288450
-MD5sum: be4630a8d607674ade1b76ca47dab314
-SHA1: ac4b15cbb48f4be582669b14ccc7605f9e213fbf
-SHA256: 8e64bc2e43473052b23479d122f23a11649c24788cab67ead28da31d953bbc35
+Installed-Size: 9744
+Filename: pool/dev.bechou.median.direct_1.1.0_iphoneos-arm64e.deb
+Size: 3624750
+MD5sum: e1c99bed101c84f471e2944b97f286f1
+SHA1: 4be13e7ba70abc0c6f0d25123ee785afa4e2b5d7
+SHA256: 2d852c7f2cc667c0270753971cbf1d64b2a56119c6fbef7be17232564dd754d6

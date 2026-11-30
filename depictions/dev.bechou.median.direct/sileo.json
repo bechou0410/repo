@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**CarPlay đa khung cho iPhone.** Median biến màn hình xe thành không gian chia 2 hoặc 3 khung toàn chiều cao cho iPhone jailbreak iOS 15–18 (rootless `arm64` và roothide `arm64e`).\n\n- **Sidebar kính mờ Liquid Glass:** Xem trước trực tiếp các khung đang mở, đổi tỉ lệ 1 chạm, đảo vị trí khung, ẩn/hiện Dock và chỉnh DPI ngay trên màn hình xe.\n- **Chia 2 & 3 khung mượt mà:** Mở song song Apple Maps, Apple Music, Spotify, Thời tiết hoặc ứng dụng iPhone đầy đủ theo tỉ lệ kéo thả mượt bằng một ngón tay.\n- **Dynamic Island nổi:** Hiển thị bìa nhạc, sóng âm 6 cột và nút phát gọn gàng ở viền trên ngay cả khi giữ thanh Dock gốc.\n- **Độ sắc nét DPI theo từng xe:** Nhớ riêng mức DPI và bố cục cho từng đầu xe kèm thanh tự hoàn tác an toàn 15 giây.\n- **Riêng tư 1 chạm & đồng bộ Lề:** Che mờ tức thì khung cá nhân mà vẫn giữ rõ bản đồ dẫn đường; tự chừa vùng hiển thị an toàn cho bong bóng cảnh báo tốc độ của Lề.\n\n**Dùng thử 7 ngày Pro miễn phí** — tự chuyển về bản Lite miễn phí sau 7 ngày, không cần thẻ. Mua mã kích hoạt Pro trọn đời (`199.000đ` VietQR) hoặc lô đại lý CarPlay Box tại [median.bechou.dev](https://median.bechou.dev/).\n\n*Quyền riêng tư: kích hoạt chỉ gửi mã băm thiết bị qua HTTPS tới `license.bechou.dev`; không lưu trữ hay theo dõi dữ liệu cá nhân.*",
+          "markdown": "**CarPlay đa khung cho iPhone.** Median biến màn hình xe thành không gian chia 2 hoặc 3 khung toàn chiều cao cho iPhone jailbreak iOS 15–18 (rootless `arm64` và roothide `arm64e`).\n\n- **Trackpad & Điều khiển từ xa 60Hz (Mới ở 1.1.0):** Biến màn hình OLED iPhone thành bàn di chuột mượt với con trỏ nổi trên CarPlay, chạm/cuộn/kéo trực tiếp trên cả ứng dụng CarPlay gốc lẫn ứng dụng iPhone và gõ bàn phím từ iPhone.\n- **Sidebar kính mờ Liquid Glass & Vách chia đa năng:** Xem trước trực tiếp các khung đang mở, đổi tỉ lệ 1 chạm, chạm vách chia để chuyển nhanh công cụ, đảo vị trí khung, ẩn/hiện Dock và chỉnh DPI ngay trên màn hình xe.\n- **Chia 2 & 3 khung mượt mà:** Mở song song Bản đồ, Nhạc, Thời tiết hoặc ứng dụng iPhone đầy đủ theo tỉ lệ kéo thả mượt bằng một ngón tay.\n- **Dynamic Island nổi & đồng bộ Lề 2.0:** Hiển thị bìa nhạc, sóng âm 6 cột ở viền trên; tự chừa vùng an toàn không đè bong bóng cảnh báo của Lề.\n- **Lái xe An toàn, Auto-Kill & Zero-Impact:** Kiểm soát nội dung khi đang di chuyển, tự đóng ứng dụng mở trên CarPlay khi rút cáp mà vẫn bảo vệ cuộc gọi đang diễn ra; bỏ qua hoàn toàn ứng dụng ngân hàng, Email và SSO doanh nghiệp.\n- **Độ sắc nét DPI theo từng xe & Riêng tư 1 chạm:** Nhớ riêng mức DPI và bố cục cho từng đầu xe kèm thanh tự hoàn tác an toàn 15 giây; che mờ tức thì khung cá nhân mà vẫn giữ rõ bản đồ.\n\n**Dùng thử 7 ngày Pro miễn phí** — tự chuyển về bản Lite miễn phí sau 7 ngày, không cần thẻ. Mua mã kích hoạt Pro trọn đời (`199.000đ` / máy hoặc Combo 3 máy `399.000đ` qua VietQR) hoặc lô đại lý CarPlay Box tại [median.bechou.dev](https://median.bechou.dev/).\n\n*Quyền riêng tư: kích hoạt chỉ gửi mã băm thiết bị qua HTTPS tới `license.bechou.dev`; không lưu trữ hay theo dõi dữ liệu cá nhân.*",
           "useSpacing": true
         },
         {
@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.0.0"
+          "text": "1.1.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -64,7 +64,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Bản quyền",
-          "text": "Dùng thử 7 ngày Pro · Nâng cấp 199.000đ"
+          "text": "Dùng thử 7 ngày Pro · 199.000đ / Combo 3 máy 399.000đ"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.1.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Trackpad OLED 60Hz & Điều khiển từ xa trên iPhone:** Di chuột mượt trên màn hình xe bằng iPhone, hỗ trợ chạm/cuộn/kéo trực tiếp trên cả khung ứng dụng CarPlay gốc (Bản đồ, Nhạc) lẫn ứng dụng iPhone, kèm truyền bàn phím từ iPhone sang CarPlay.\n- **Vách chia Trung tâm công cụ & Lề 2.0:** Chạm nhanh vách chia để đổi công cụ; đồng bộ vùng an toàn tự động với bong bóng của Lề.\n- **Lái xe An toàn (Safe Drive) & Tự đóng khi rút cáp (Auto-Kill):** Kiểm soát riêng nội dung video khi đang di chuyển; tự dọn các ứng dụng mở trên CarPlay sau khi ngắt kết nối xe mà vẫn bảo vệ cuộc gọi đang diễn ra.\n- **Zero-Impact Bridge & Khôi phục ổn định:** Không cài hook vào ứng dụng ngân hàng, Email (Gmail, Mail, Outlook), SSO doanh nghiệp và các app không chọn; chặn auto-PiP khi đang chiếu lên CarPlay; phục hồi đứng hình video sau khi khóa màn hình; chuẩn hóa vùng tai thỏ, gia cố watchdog iOS 15–16 và cảnh báo xung đột tweak sớm.\n- Đồng bộ hoàn chỉnh 9 ngôn ngữ và phát hành đồng thời cho **rootless (`arm64`)** & **roothide (`arm64e`)**."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.0",
