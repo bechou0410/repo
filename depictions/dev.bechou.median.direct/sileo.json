@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**CarPlay đa khung cho iPhone.** Median biến màn hình xe thành không gian chia 2 hoặc 3 khung toàn chiều cao cho iPhone jailbreak iOS 15–18 (rootless `arm64` và roothide `arm64e`).\n\n- **Trackpad & Điều khiển từ xa 60Hz (Mới ở 1.1.0):** Biến màn hình OLED iPhone thành bàn di chuột mượt với con trỏ nổi trên CarPlay, chạm/cuộn/kéo trực tiếp trên cả ứng dụng CarPlay gốc lẫn ứng dụng iPhone và gõ bàn phím từ iPhone.\n- **Sidebar kính mờ Liquid Glass & Vách chia đa năng:** Xem trước trực tiếp các khung đang mở, đổi tỉ lệ 1 chạm, chạm vách chia để chuyển nhanh công cụ, đảo vị trí khung, ẩn/hiện Dock và chỉnh DPI ngay trên màn hình xe.\n- **Chia 2 & 3 khung mượt mà:** Mở song song Bản đồ, Nhạc, Thời tiết hoặc ứng dụng iPhone đầy đủ theo tỉ lệ kéo thả mượt bằng một ngón tay.\n- **Dynamic Island nổi & đồng bộ Lề 2.0:** Hiển thị bìa nhạc, sóng âm 6 cột ở viền trên; tự chừa vùng an toàn không đè bong bóng cảnh báo của Lề.\n- **Lái xe An toàn, Auto-Kill & Zero-Impact:** Kiểm soát nội dung khi đang di chuyển, tự đóng ứng dụng mở trên CarPlay khi rút cáp mà vẫn bảo vệ cuộc gọi đang diễn ra; bỏ qua hoàn toàn ứng dụng ngân hàng, Email và SSO doanh nghiệp.\n- **Độ sắc nét DPI theo từng xe & Riêng tư 1 chạm:** Nhớ riêng mức DPI và bố cục cho từng đầu xe kèm thanh tự hoàn tác an toàn 15 giây; che mờ tức thì khung cá nhân mà vẫn giữ rõ bản đồ.\n\n**Dùng thử 7 ngày Pro miễn phí** — tự chuyển về bản Lite miễn phí sau 7 ngày, không cần thẻ. Mua mã kích hoạt Pro trọn đời (`199.000đ` / máy hoặc Combo 3 máy `399.000đ` qua VietQR) hoặc lô đại lý CarPlay Box tại [median.bechou.dev](https://median.bechou.dev/).\n\n*Quyền riêng tư: kích hoạt chỉ gửi mã băm thiết bị qua HTTPS tới `license.bechou.dev`; không lưu trữ hay theo dõi dữ liệu cá nhân.*",
+          "markdown": "**CarPlay đa khung cho iPhone.** Median biến màn hình xe thành không gian chia 2 hoặc 3 khung toàn chiều cao cho iPhone jailbreak iOS 15–18 (rootless `arm64` và roothide `arm64e`).\n\n- **CarPlay Quick QR đa quốc gia (Mới ở 1.2.0):** Tạo và chiếu mã QR offline ngay trên màn hình xe — hỗ trợ **VietQR kèm 52 logo ngân hàng**, Wi-Fi xe hơi, SEPA/Tip quốc tế và QR tùy chỉnh.\n- **Co-Pilot cho ghế phụ & Trackpad OLED 60Hz:** Mở ứng dụng/điều khiển nhanh từ ghế phụ qua Co-Pilot; biến màn hình OLED iPhone thành bàn di chuột 60Hz với con trỏ nổi và gõ bàn phím trực tiếp lên CarPlay.\n- **Dynamic Island nổi thông minh & đồng bộ Lề:** 3 kích cỡ chuẩn gọn gàng, tự ẩn thông minh và vuốt lên để thu gọn; hiển thị bìa nhạc, sóng âm 6 cột ở viền trên và tự chừa vùng an toàn không đè bong bóng của Lề.\n- **Sidebar kính mờ Liquid Glass & Vách chia đa năng:** Xem trước trực tiếp các khung đang mở, đổi tỉ lệ 1 chạm, đảo vị trí khung ngay trên vách chia, ẩn/hiện Dock và chỉnh DPI theo từng đầu xe kèm tự hoàn tác an toàn 15 giây.\n- **Lái xe An toàn, Auto-Kill, Riêng tư 1 chạm & Zero-Impact:** Kiểm soát nội dung khi đang di chuyển, tự đóng ứng dụng CarPlay khi rút cáp (giữ nguyên cuộc gọi), làm mờ tức thì khung cá nhân; bỏ qua hoàn toàn ứng dụng ngân hàng, Email và SSO doanh nghiệp.\n\n**Dùng thử 14 ngày Pro miễn phí** — tự chuyển về bản Lite miễn phí sau 14 ngày, không cần thẻ. Mua mã kích hoạt Pro trọn đời (`199.000đ` / máy hoặc Combo 3 máy `399.000đ` qua VietQR) hoặc lô đại lý CarPlay Box tại [median.bechou.dev](https://median.bechou.dev/).\n\n*Quyền riêng tư: kích hoạt chỉ gửi mã băm thiết bị và phiên bản ứng dụng qua HTTPS tới `license.bechou.dev`; không lưu trữ hay theo dõi dữ liệu cá nhân.*",
           "useSpacing": true
         },
         {
@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.1.0"
+          "text": "1.2.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -64,7 +64,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Bản quyền",
-          "text": "Dùng thử 7 ngày Pro · 199.000đ / Combo 3 máy 399.000đ"
+          "text": "Dùng thử 14 ngày Pro · 199.000đ / Combo 3 máy 399.000đ"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.2.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Tăng hạn dùng thử Pro lên 14 ngày miễn phí** (tự động cộng bù +7 ngày cho toàn bộ thiết bị đang dùng thử) và cân đối lại gói Lite/Pro gọn gàng, minh bạch.\n- **CarPlay Quick QR đa quốc gia & 52 logo ngân hàng VietQR:** Bàn phím nhập số tiền mới ngay trên CarPlay, đồng bộ danh sách ngân hàng định kỳ, hỗ trợ thêm QR Wi-Fi xe hơi, SEPA/Tip quốc tế và QR tùy chỉnh (offline 100%).\n- **Dynamic Island nổi thông minh & tinh chỉnh Overlay:** Tự động ẩn gọn khi không thao tác, hỗ trợ vuốt lên để thu gọn, 3 cỡ chuẩn gọn đẹp, nút đổi khung 1 chạm trên vách chia và cập nhật bố cục khung phóng to khi đổi tỉ lệ.\n- **Trung tâm Thông báo & Nhắc cập nhật tự động 9 ngôn ngữ:** Nhận tin phát hành bản mới, thông báo hệ thống và mở nhanh Sileo cập nhật ngay trong ứng dụng Median (0 kết nối mạng trong `CarPlay.app`).\n- Đóng gói đồng thời cho **rootless (`arm64`)** và **roothide (`arm64e`)**."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.1.0",
