@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.2.0"
+          "text": "1.3.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -91,6 +91,20 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "1.3.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Dynamic Island nổi Always-On & tô màu theo bìa nhạc:** Luôn giữ Compact Pill gọn gàng và dịu sáng khi rảnh (chạm 1 lần mở thẳng Card, bỏ thao tác trung gian), đồng bộ sắc độ từ ảnh bìa đang phát.\n- **Auto-Resume Session theo từng đầu xe:** Tự động nhớ và khôi phục bố cục đang chạy khi kết nối lại trong TTL cấu hình (kèm thông báo hoàn tác an toàn).\n- **Tối ưu dung lượng gói -54% (còn 2,1 MB):** Tối ưu biên dịch `-Oz`, `-dead_strip`, nén `xz -9` và ảnh BankIcons lossless.\n- **Đồng bộ catalog & logo ngân hàng VietQR trực tiếp từ `median.bechou.dev`.**"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "1.2.0",
           "useBoldText": true,
           "useBottomMargin": false
@@ -98,7 +112,7 @@
         {
           "class": "DepictionMarkdownView",
           "useSpacing": true,
-          "markdown": "- **Tăng hạn dùng thử Pro lên 14 ngày miễn phí** (tự động cộng bù +7 ngày cho toàn bộ thiết bị đang dùng thử) và cân đối lại gói Lite/Pro gọn gàng, minh bạch.\n- **CarPlay Quick QR đa quốc gia & đồng bộ ngân hàng từ median.bechou.dev:** Bàn phím nhập số tiền ngay trên CarPlay, đồng bộ danh sách & logo ngân hàng VietQR, hỗ trợ QR Wi-Fi xe hơi, SEPA/Tip quốc tế và QR tùy chỉnh (offline 100%).\n- **Dynamic Island nổi Always-On & Auto-Resume Session:** Luôn hiển thị Compact Pill và dịu sáng nhẹ khi rảnh (chạm 1 lần mở thẳng Card, không bị ẩn xuống 5 pt); tô màu theo bìa nhạc, tự khôi phục bố cục theo từng xe và đổi khung 1 chạm trên vách chia.\n- **Tối ưu dung lượng gói giảm hơn 54% (còn 2,1 MB)** nhờ tối ưu biên dịch & nén `xz -9`, kèm **Trung tâm Thông báo & Nhắc cập nhật tự động 9 ngôn ngữ** (0 kết nối mạng trong `CarPlay.app`).\n- Đóng gói đồng thời cho **rootless (`arm64`)** và **roothide (`arm64e`)**."
+          "markdown": "- **Tăng hạn dùng thử Pro lên 14 ngày miễn phí** (tự động cộng bù +7 ngày cho toàn bộ thiết bị đang dùng thử) và cân đối lại gói Lite/Pro gọn gàng, minh bạch.\n- **CarPlay Quick QR đa quốc gia & 52 logo ngân hàng VietQR:** Bàn phím nhập số tiền mới ngay trên CarPlay, đồng bộ danh sách ngân hàng định kỳ, hỗ trợ thêm QR Wi-Fi xe hơi, SEPA/Tip quốc tế và QR tùy chỉnh (offline 100%).\n- **Trung tâm Thông báo & Nhắc cập nhật tự động 9 ngôn ngữ:** Nhận tin phát hành bản mới, thông báo hệ thống và mở nhanh Sileo cập nhật ngay trong ứng dụng Median (0 kết nối mạng trong `CarPlay.app`).\n- Đóng gói đồng thời cho **rootless (`arm64`)** và **roothide (`arm64e`)**."
         },
         {
           "class": "DepictionSeparatorView"
