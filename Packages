@@ -53,12 +53,12 @@ Author: bechou
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Conflicts: dev.bechou.median
-Installed-Size: 12512
+Installed-Size: 11584
 Filename: pool/dev.bechou.median.direct_1.2.0_iphoneos-arm64.deb
-Size: 4771308
-MD5sum: 2ff0df63f91e53ee5b0a4630b44b8e96
-SHA1: 140e3c99e191f48e59e8ddf5ec9c075d9fcfc906
-SHA256: e0f41c1f0bd54f9bdd16c1a0cee7587b7bcff8c9a3ce4ff5f95fd0e4f8170a44
+Size: 2201384
+MD5sum: 1798782717f5083f56485fb95b607d66
+SHA1: 80096544ed912e9efc9491664ba33fd5b982f7a2
+SHA256: a8c79d16b86bc2e2e980c510f7d9dbb0fcc11aa9363d62d414e71c297c0d51b8
 
 Package: dev.bechou.median.direct
 Name: Median
@@ -73,9 +73,9 @@ Author: bechou
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Conflicts: dev.bechou.median
-Installed-Size: 12512
+Installed-Size: 11584
 Filename: pool/dev.bechou.median.direct_1.2.0_iphoneos-arm64e.deb
-Size: 4771152
-MD5sum: 11fd37936de0909fc3052700e0ad561c
-SHA1: 0f01db654c7223517c3b7da312f67e11f020e1df
-SHA256: 673c385500ea7c6e207152ad4cbe5171c2fb83828546cc8826be015ace49255a
+Size: 2202772
+MD5sum: 43d38ef0e9307193c80f6d800a5a1c15
+SHA1: 4d468f32a54fe430cd4b3e3cebfce4aab449baa2
+SHA256: a526a0d59c7cf2bf29e66a5c12a9c80f9c682dc473b2bebfd2d68955acdef321
