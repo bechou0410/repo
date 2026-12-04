@@ -1,0 +1,98 @@
+name: Rebuild APT Repository Index
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'pool/**'
+      - 'beta/pool/**'
+      - 'alpha/pool/**'
+      - 'tools/packages-extra.json'
+  workflow_dispatch:
+    inputs:
+      suites:
+        description: 'Suites to rebuild (all, stable, beta, alpha)'
+        required: false
+        default: 'all'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rebuild-apt-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    if: ${{ !contains(github.event.head_commit.message, '[skip ci]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build APT indices (Packages*, Release)
+        env:
+          SUITE_INPUT: ${{ github.event.inputs.suites || 'all' }}
+        run: |
+          set -euo pipefail
+          command -v dpkg-deb >/dev/null
+
+          shopt -s nullglob
+          if [ "$SUITE_INPUT" = "all" ] || [ "$SUITE_INPUT" = "stable" ]; then
+            echo "Building stable index..."
+            python3 tools/build-index.py
+          fi
+
+          if [ "$SUITE_INPUT" = "all" ] || [ "$SUITE_INPUT" = "beta" ]; then
+            beta_debs=(beta/pool/*.deb)
+            if [ ${#beta_debs[@]} -gt 0 ]; then
+              echo "Building beta index..."
+              python3 tools/build-index.py beta
+            fi
+          fi
+
+          if [ "$SUITE_INPUT" = "all" ] || [ "$SUITE_INPUT" = "alpha" ]; then
+            alpha_debs=(alpha/pool/*.deb)
+            if [ ${#alpha_debs[@]} -gt 0 ]; then
+              echo "Building alpha index..."
+              python3 tools/build-index.py alpha
+            fi
+          fi
+
+      - name: Commit updated index files
+        id: commit
+        run: |
+          set -euo pipefail
+          git add Packages Packages.gz Packages.bz2 Packages.xz Release
+          [ -d beta ] && git add beta/Packages beta/Packages.gz beta/Packages.bz2 beta/Packages.xz beta/Release 2>/dev/null || true
+          [ -d alpha ] && git add alpha/Packages alpha/Packages.gz alpha/Packages.bz2 alpha/Packages.xz alpha/Release 2>/dev/null || true
+
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No index changes to commit."
+            exit 0
+          fi
+
+          git config user.name "bechou-apt-bot"
+          git config user.email "bot@bechou.dev"
+          git commit -m "chore(apt): rebuild Packages and Release [skip ci]"
+          git pull --rebase origin main
+          git push origin main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Deploy Cloudflare Pages mirror (optional)
+        if: ${{ env.HAS_CF == 'true' }}
+        env:
+          HAS_CF: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          sh tools/deploy-cloudflare.sh
