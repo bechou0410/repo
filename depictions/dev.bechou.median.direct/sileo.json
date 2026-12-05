@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.5.0"
+          "text": "1.6.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.6.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Chế độ máy RAM yếu (Low-RAM Auto / On / Off):** Tự bật trên iPhone RAM ≤ 3,5 GB (iPhone 7/8/X), chủ động giải phóng các scene pane ẩn và giảm nhịp polling nền.\n- **Universal Jetsam Auto-Heal:** Mở rộng tự động theo dõi đổi PID và căn lại geometry (`+1.5s / +4.5s / +8.5s`) cho **mọi app pane bên thứ 3** bị iOS Jetsam kill.\n- **Box Power Guard / Disconnect Sleep:** Tự khóa/ngủ màn hình và thu gọn timer khi rút cáp / tắt máy xe cho iPhone Box cắm cố định (vẫn hủy tức thì khi cắm lại hoặc đang có cuộc gọi).\n- **Chuyển nhanh Preset 1 chạm trên Sidebar:** Xoay vòng qua tối đa 3 bố cục gần nhất / đã ghim ngay trên CarPlay không cần mở iPhone."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.5.0",
