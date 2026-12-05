@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.6.0"
+          "text": "1.6.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.6.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Tối ưu đầu CarPlay màn hình dọc & vuông (`480x800`, `540x960`, `600x900`, vuông):** Tự động clamp bề rộng & phạm vi kéo ngang Dynamic Island theo khung an toàn, không tràn mép hay đè Dock / thanh trạng thái.\n- **Chuẩn hóa chia dọc 60/40 & bàn phím trên màn vuông/dọc:** Giữ bố cục gọn gàng, không cắt chữ app CarPlay gốc.\n- **Gồm toàn bộ nâng cấp từ 1.6.0:** Low-RAM Mode (`Auto/On/Off`), Universal Jetsam Auto-Heal mọi app pane, Box Power Guard và Đổi nhanh 3 Preset 1 chạm."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.6.0",
