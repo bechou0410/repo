@@ -5,7 +5,7 @@ Two sources live here: the stable one at the root (https://repo.bechou.dev/) and
 (https://repo.bechou.dev/beta/), for a small group of testers. Each has its own pool/, Packages (plain, .gz,
 .bz2, .xz) and Release. Each package's stanza is its control file as built, plus Filename, Size and digests,
 plus the fields in tools/packages-extra.json for that package (Sileo's depiction and icon).
-Run it after adding or removing a .deb: python3 tools/build-index.py [beta]
+Run it after adding or removing a .deb: python3 tools/build-index.py [beta|alpha]
 """
 import bz2, gzip, hashlib, json, lzma, subprocess, sys
 from pathlib import Path
@@ -19,6 +19,12 @@ SOURCES = {
         'Label': 'bechou',
         'Suite': 'stable',
         'Description': 'Tweak của bechou cho iPhone đã jailbreak (rootless và roothide).',
+    }),
+    'alpha': ('alpha', {
+        'Origin': 'bechou alpha',
+        'Label': 'bechou alpha',
+        'Suite': 'alpha',
+        'Description': 'Median alpha cho nhom thu (rootless va roothide).',
     }),
     'beta': ('beta', {
         'Origin': 'bechou beta',
@@ -67,7 +73,7 @@ def stanza(deb):
 def main():
     name = sys.argv[1] if len(sys.argv) > 1 else 'stable'
     if name not in SOURCES or len(sys.argv) > 2:
-        sys.exit('Usage: python3 tools/build-index.py [beta]')
+        sys.exit('Usage: python3 tools/build-index.py [beta|alpha]')
     folder, fields = SOURCES[name]
     root = (SITE / folder).resolve()
     debs = sorted((root / 'pool').glob('*.deb'))

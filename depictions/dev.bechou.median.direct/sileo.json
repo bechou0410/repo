@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.3.0"
+          "text": "1.4.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.4.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Tự đồng bộ lại Google Maps khi bị Jetsam / khởi động lại trong ô:** Phát hiện PID Google Maps mới khi `reattachIfLost`, tự bắn lại tín hiệu `gmaps-pane` theo đợt (`0s / 2s / 5s / 9s`) và chạy pass căn chỉnh muộn `4.0s / 8.5s` để hết tình trạng lệch mép phải hoặc mất thẻ sau khi mở lại.\n- **Lưu trạng thái ẩn Dock xuyên suốt các lần cắm xe:** Tùy chọn mới giữ nguyên trạng thái ẩn/hiện Dock qua mỗi phiên CarPlay.\n- **Bao gồm toàn bộ nâng cấp từ 1.3.0:** Dynamic Island Always-On tô màu theo bìa nhạc, Auto-Resume Session theo từng đầu xe, VietQR đa ngân hàng và tối ưu gói cài `2,1 MB` (`arm64` & `arm64e`)."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.3.0",
