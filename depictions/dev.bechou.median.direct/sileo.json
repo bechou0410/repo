@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.4.0"
+          "text": "1.5.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.5.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Kéo ngang tự do Dynamic Island trên hàng top:** Khi hiện Dock, có thể kéo cụm pill sang bất kỳ vị trí nào trên hàng trên cùng, nhớ vị trí qua từng phiên, thả gần tâm (`±18pt`) tự hút về giữa hoặc vuốt lên để lướt nhanh về chính giữa.\n- **Dynamic Island Always-On rõ nét liên tục:** Giữ cụm pill nổi bật rõ ràng ngay cả khi không phát nhạc, bỏ tự làm mờ khi rảnh.\n- **Đồng bộ thông báo & nhắc cập nhật chạy nền (`BGAppRefreshTask` + CarPlay wake):** Nhận tin bản mới và thông báo sự kiện kịp thời hơn kể cả khi chưa mở lại app Median."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.4.0",
