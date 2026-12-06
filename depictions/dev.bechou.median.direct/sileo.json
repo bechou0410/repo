@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.7.0"
+          "text": "1.7.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.7.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Tự khôi phục khóa Keychain trên cùng iPhone (`Same-Device Rekey`):** Khi cài lại jailbreak, đổi rootless ↔ roothide hoặc mất Keychain trên đúng iPhone đã kích hoạt, chỉ cần nhập lại mã `MDN-...` cũ (hoặc bấm link kích hoạt từ `median.bechou.dev`) để tự xoay khóa và cấp lại giấy phép Pro ngoại tuyến 90 ngày — **không tốn lượt chuyển máy** và **không dính thời gian chờ 30 ngày**.\n- **Hỗ trợ khôi phục cho máy đang dùng thử / vừa cấp lại mã:** Máy dùng thử mất Keychain trước khi mua Pro, hoặc máy vừa lấy lại mã qua cổng đơn hàng, đều kích hoạt mượt trong một bước.\n- **Thêm lối tắt “Quên mã? Lấy lại tại median.bechou.dev”** ngay dưới ô nhập mã kích hoạt trong `Median.app` (hỗ trợ đủ 9 ngôn ngữ) để mở thẳng trang tra cứu đơn hàng bằng Email OTP."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.7.0",
