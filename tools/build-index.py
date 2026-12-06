@@ -18,7 +18,7 @@ SOURCES = {
         'Origin': 'bechou',
         'Label': 'bechou',
         'Suite': 'stable',
-        'Description': 'Tweak của bechou cho iPhone đã jailbreak (rootless và roothide).',
+        'Description': 'Tweak của bechou cho iPhone đã jailbreak (rootless, roothide và rootful).',
     }),
     'alpha': ('alpha', {
         'Origin': 'bechou alpha',
@@ -36,7 +36,7 @@ SOURCES = {
 SHARED = {
     'Version': '1.0',
     'Codename': 'ios',
-    'Architectures': 'iphoneos-arm64 iphoneos-arm64e',
+    'Architectures': 'iphoneos-arm iphoneos-arm64 iphoneos-arm64e',
     'Components': 'main',
 }
 

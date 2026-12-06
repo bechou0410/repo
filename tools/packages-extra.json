@@ -6,5 +6,9 @@
   "dev.bechou.median.direct": {
     "SileoDepiction": "https://repo.bechou.dev/depictions/dev.bechou.median.direct/sileo.json",
     "Icon": "https://repo.bechou.dev/assets/median/icon.png"
+  },
+  "com.chou.ythud": {
+    "SileoDepiction": "https://repo.bechou.dev/depictions/com.chou.ythud/sileo.json",
+    "Icon": "https://repo.bechou.dev/assets/repo-icon.png"
   }
 }

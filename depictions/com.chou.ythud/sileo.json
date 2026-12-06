@@ -1,0 +1,99 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "tintColor": "#136C5B",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Tiếng Việt",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "YTHUD 0.2.0 · experimental"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Đưa video YouTube vào vùng hình của ô nhạc Now Playing trên CarPlay Dashboard. Giữ mini player native, nút Next, Pause/Play, tự chuyển video và chạm video để mở lại YouTube trên CarPlay."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Tương thích"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "iOS 15.0+ · Rootless (`iphoneos-arm64`), Roothide (`iphoneos-arm64e`) và Rootful (`iphoneos-arm`) · `arm64 + arm64e`.\n\n- **Đã kiểm máy thật:** iPhone 11 / iOS 18.6.2 (ElleKit, YouTube 21.41.5, CarSurf).\n- **iOS 15, 16–17, 26.0+:** dùng nhánh tương thích runtime (`CAR*`, `sharedApplicationLibrary`, `_buttonStackView`, `DBSceneWidgetViewController`) có kiểm tra ABI và fail-closed; chưa kiểm trên máy thật.\n- Không khóa phiên bản YouTube; cần bridge CarPlay đang có để mở YouTube trên CarPlay."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Phiên bản",
+          "text": "0.2.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "iOS",
+          "text": "15.0+ (rootless, roothide, rootful)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Giới hạn",
+          "text": "Chưa hỗ trợ livestream; iOS 15 không đóng băng khung hình khi Pause"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Mã nguồn & bảng tương thích (GitHub)",
+          "action": "https://github.com/bechou0410/ythud",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "English",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "YTHUD 0.2.0 · experimental"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Shows YouTube video in the Now Playing music tile on CarPlay Dashboard. Keeps YouTube’s native mini player, Next, Pause/Play, automatic next-video flow, and tap-to-return to YouTube on CarPlay."
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "Compatibility"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "iOS 15.0+ · Rootless (`iphoneos-arm64`), Roothide (`iphoneos-arm64e`), and Rootful (`iphoneos-arm`) · `arm64 + arm64e`.\n\n- **Device-verified:** iPhone 11 / iOS 18.6.2 (ElleKit, YouTube 21.41.5, CarSurf).\n- **iOS 15, 16–17, 26.0+:** ABI-guarded runtime routes (`CAR*`, `sharedApplicationLibrary`, `_buttonStackView`, `DBSceneWidgetViewController`); not yet device-tested.\n- No YouTube version lock; requires an existing CarPlay app bridge."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "0.2.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "iOS",
+          "text": "15.0+ (rootless, roothide, rootful)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Limitations",
+          "text": "No livestream output; paused freeze-frame requires iOS 16+"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source & Compatibility Matrix (GitHub)",
+          "action": "https://github.com/bechou0410/ythud",
+          "openExternal": true
+        }
+      ]
+    }
+  ]
+}

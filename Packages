@@ -1,3 +1,72 @@
+Package: com.chou.ythud
+Name: YTHUD
+Description: YouTube video in the CarPlay Dashboard music tile. Runtime ABI-guarded for iOS 15+; rootless, roothide, and rootful builds. Livestream output is not supported.
+Maintainer: chou
+Author: chou
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Conflicts: com.chou.youtube-dashboard
+Replaces: com.chou.youtube-dashboard
+Homepage: https://github.com/bechou0410/ythud
+Bugs: https://github.com/bechou0410/ythud/issues
+Depiction: https://repo.bechou.dev/depictions/com.chou.ythud/
+SileoDepiction: https://repo.bechou.dev/depictions/com.chou.ythud/sileo.json
+Architecture: iphoneos-arm
+Version: 0.2.0
+Installed-Size: 416
+Icon: https://repo.bechou.dev/assets/repo-icon.png
+Filename: pool/com.chou.ythud_0.2.0_iphoneos-arm.deb
+Size: 73738
+MD5sum: 7176ba3d83db6aefa6707a29757471f9
+SHA1: 2d7f6b742e90949912aa312ba4f711a396963895
+SHA256: 736e8e420275a40c4e706b0ef518275e9609310510c4ab8a831d986dc875d1bf
+
+Package: com.chou.ythud
+Name: YTHUD
+Description: YouTube video in the CarPlay Dashboard music tile. Runtime ABI-guarded for iOS 15+; rootless, roothide, and rootful builds. Livestream output is not supported.
+Maintainer: chou
+Author: chou
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Conflicts: com.chou.youtube-dashboard
+Replaces: com.chou.youtube-dashboard
+Homepage: https://github.com/bechou0410/ythud
+Bugs: https://github.com/bechou0410/ythud/issues
+Depiction: https://repo.bechou.dev/depictions/com.chou.ythud/
+SileoDepiction: https://repo.bechou.dev/depictions/com.chou.ythud/sileo.json
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 416
+Icon: https://repo.bechou.dev/assets/repo-icon.png
+Filename: pool/com.chou.ythud_0.2.0_iphoneos-arm64.deb
+Size: 74030
+MD5sum: c37f9b9888b99757163bff1f5b442735
+SHA1: 4e594de6b2f4b044a3881c2778c8dfe01197df6d
+SHA256: 0f6f7b4b019580b848b1b2f8502f09bf3d50a6266c5933a334303a561f5e636d
+
+Package: com.chou.ythud
+Name: YTHUD
+Description: YouTube video in the CarPlay Dashboard music tile. Runtime ABI-guarded for iOS 15+; rootless, roothide, and rootful builds. Livestream output is not supported.
+Maintainer: chou
+Author: chou
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit
+Conflicts: com.chou.youtube-dashboard
+Replaces: com.chou.youtube-dashboard
+Homepage: https://github.com/bechou0410/ythud
+Bugs: https://github.com/bechou0410/ythud/issues
+Depiction: https://repo.bechou.dev/depictions/com.chou.ythud/
+SileoDepiction: https://repo.bechou.dev/depictions/com.chou.ythud/sileo.json
+Architecture: iphoneos-arm64e
+Version: 0.2.0
+Installed-Size: 416
+Icon: https://repo.bechou.dev/assets/repo-icon.png
+Filename: pool/com.chou.ythud_0.2.0_iphoneos-arm64e.deb
+Size: 73954
+MD5sum: e265d3c29c0729f7a1eec812bcdfd544
+SHA1: f32d93f801ff12a367c9b831e8b4073271370a81
+SHA256: e2fa0d64348794f328a443d6dde62b1177a987873cf0fbdd593c5a92d3f0760f
+
 Package: dev.bechou.le
 Name: Lề
 Description: Tốc độ, biển giới hạn, biển báo và làn đường trên CarPlay, từ VietMap Live, GOFA hoặc Waze: bubble nổi trên mọi màn hình và thẻ trong Google Maps.

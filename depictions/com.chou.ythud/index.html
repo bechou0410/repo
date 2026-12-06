@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>YTHUD · repo.bechou.dev</title>
+<meta name="description" content="YTHUD 0.2.0: đưa video YouTube vào ô nhạc Now Playing trên CarPlay Dashboard (iOS 15.0+, rootless / roothide / rootful).">
+<link rel="icon" href="../../assets/repo-favicon.png">
+<link rel="stylesheet" href="../../assets/home.css">
+<style>
+.dep { padding-block: var(--space-xl) var(--space-3xl); display: grid; gap: var(--space-lg); }
+.dep h1 { font-size: clamp(2rem, 4vw + 1rem, 3.25rem); line-height: 1; }
+.dep h2 { font-size: var(--text-xl); margin-top: var(--space-md); }
+.dep p, .dep li { color: var(--color-ink-2); max-width: 68ch; }
+.dep ul { padding-left: 1.25rem; display: grid; gap: var(--space-2xs); }
+.dep__links { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+.dep__section { padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); display: grid; gap: var(--space-sm); }
+</style>
+</head>
+<body class="home">
+<header class="top">
+  <div class="container">
+    <a class="wordmark" href="../../"><img src="../../assets/repo-icon.png" alt="" width="32" height="32">bechou</a>
+  </div>
+</header>
+<main class="container dep">
+  <div>
+    <h1>YTHUD</h1>
+    <p class="lead">0.2.0 · iOS 15.0+ · Rootless / Roothide / Rootful · Experimental</p>
+  </div>
+  <div class="dep__links">
+    <a class="btn" href="sileo://source/https://repo.bechou.dev/">Thêm vào Sileo</a>
+    <a class="btn btn--quiet" href="zbra://sources/add/https://repo.bechou.dev/">Thêm vào Zebra</a>
+    <a class="btn btn--quiet" href="https://github.com/bechou0410/ythud">GitHub Source</a>
+  </div>
+  <section class="dep__section" id="vi" lang="vi">
+    <h2>Tiếng Việt</h2>
+    <p>Đưa video YouTube vào vùng hình của ô nhạc Now Playing trên CarPlay Dashboard. Giữ nguyên mini player native, thanh tiến trình, nút Next, Pause/Play, tự chuyển video và chạm vào video để trở lại YouTube trên CarPlay.</p>
+    <ul>
+      <li><strong>Hệ hỗ trợ:</strong> iOS 15.0+, fat <code>arm64 + arm64e</code>, đóng gói đủ 3 hệ: rootless (<code>iphoneos-arm64</code>), roothide (<code>iphoneos-arm64e</code>), rootful (<code>iphoneos-arm</code>).</li>
+      <li><strong>Trạng thái kiểm chứng:</strong> Đã kiểm thực tế trên iPhone 11 / iOS 18.6.2 (ElleKit, YouTube 21.41.5, CarSurf). Các nhánh iOS 15 (<code>CAR*</code>), iOS 16–17 (<code>DB*</code> + <code>sharedApplicationLibrary</code>), iOS 26.0 (<code>_buttonStackView</code>) và iOS 26.1–27.x (<code>DBSceneWidgetViewController</code>) đã đối chiếu header/binary và kiểm ABI tại runtime, chưa kiểm trên máy thật.</li>
+      <li><strong>Giới hạn:</strong> Chưa hỗ trợ livestream; cần bridge CarPlay sẵn có để mở YouTube trên CarPlay; iOS 15 tự bỏ qua khung hình đóng băng khi Pause do thiếu API <code>copyDisplayedPixelBuffer</code>.</li>
+    </ul>
+  </section>
+  <section class="dep__section" id="en" lang="en">
+    <h2>English</h2>
+    <p>Shows YouTube video in the Now Playing music tile on CarPlay Dashboard while preserving YouTube’s native mini player, progress bar, Next/Pause/Play controls, autoplay, and tap-to-return to YouTube on CarPlay.</p>
+    <ul>
+      <li><strong>Supported range:</strong> iOS 15.0+, fat <code>arm64 + arm64e</code>, shipped for rootless (<code>iphoneos-arm64</code>), roothide (<code>iphoneos-arm64e</code>), and rootful (<code>iphoneos-arm</code>).</li>
+      <li><strong>Verification:</strong> Device-verified on iPhone 11 / iOS 18.6.2 (ElleKit, YouTube 21.41.5, CarSurf). iOS 15, 16–17, 26.0, and 26.1–27.x routes are header/binary-verified and runtime ABI-guarded, pending physical device tests.</li>
+      <li><strong>Limitations:</strong> Livestream output is unsupported; requires an existing CarPlay app bridge; paused freeze-frame capture degrades cleanly on iOS 15.</li>
+    </ul>
+  </section>
+</main>
+<footer class="foot">
+  <div class="container">
+    <p>© 2026 bechou · MIT license.</p>
+    <p>Independent project; not affiliated with Apple, Google, or YouTube.</p>
+  </div>
+</footer>
+</body>
+</html>
