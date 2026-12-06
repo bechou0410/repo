@@ -54,7 +54,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Phiên bản",
-     "text": "0.2.5"
+     "text": "0.2.6"
     },
     {
      "class": "DepictionTableTextView",
@@ -83,6 +83,17 @@
    "tabname": "Thay đổi",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.2.6",
+     "useBoldText": true,
+     "useBottomMargin": false
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "useSpacing": true,
+     "markdown": "- **Waze chạy ngầm không cần mở app:** Khi chọn nguồn Waze cùng “Tự đánh thức”, Lề tự dò hàm khởi chạy định vị theo bản Waze cài trên máy (không khóa cứng theo một bản, đã kiểm chứng tới Waze 5.27.5), tự bật phiên realtime để nhận đủ tốc độ, giới hạn tốc độ và cảnh báo cộng đồng khi đánh thức ngầm, rồi tự nhường quyền khi bạn mở Waze hoặc tắt gọn khi rời CarPlay.\n- **Thêm biển báo mới từ VietMap Live:** Biển tốc độ tối thiểu **R.306** (nền xanh số trắng trên cao tốc) và nhóm biển **cấm dừng / cấm đỗ (P.130, P.131a/b/c)** trên cả bubble nổi, ô Dashboard lẫn thẻ Google Maps.\n- **Tương thích ổn định thẻ Google Maps khi chạy cùng Median:** Khắc phục tình trạng mất thẻ trên Google Maps và tự chuyển sang bubble nổi sau khi Google Maps tự nạp lại / bị Jetsam trong ô chia màn. Lề theo dõi `AZCarPlayView` qua mọi hook layout/cấu hình, tự quét lại cửa sổ CarPlay khi cần, lắng nghe trực tiếp tín hiệu chia màn của Median và giữ tín hiệu thẻ khi ô bên cạnh trên Median nhận tiêu điểm.\n- Sau khi cập nhật (nên cập nhật kèm **Median 1.6.2** nếu dùng chia màn): respring, rồi tắt hẳn và mở lại các app nguồn (VietMap Live / GOFA / Waze) và Google Maps."
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "0.2.5",
