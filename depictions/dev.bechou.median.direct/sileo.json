@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.6.1"
+          "text": "1.6.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.6.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Tương thích sâu với thẻ Google Maps của Lề sau khi Google Maps tự nạp lại / Jetsam trong ô chia màn:**\n  - Sửa lỗi sentinel `NOTIFY_TOKEN_INVALID` của token `dev.bechou.median.gmaps-pane` để không bao giờ bỏ sót trạng thái chia màn khi token bằng `0`.\n  - Mở rộng đợt phát lại tín hiệu `gmaps-pane` (`1.5s / 4.0s / 8.0s / 13.0s`) và tách riêng generation cho pass căn lại khung muộn (`1.5s / 4.5s / 8.5s / 13.0s`, đồng thời gọi lại foreground nếu scene chưa active) để không bị hủy sớm khi Google Maps khởi động nguội 9–13 giây.\n- **Bao gồm các nâng cấp Quick QR mới nhất:** Tab chọn thẻ QR trên CarPlay với thanh trượt lò xo, thẻ standee có khung ngắm, cùng ô mật khẩu Wi-Fi kính mờ chạm để ẩn/hiện."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.6.1",
