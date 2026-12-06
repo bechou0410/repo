@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.6.2"
+          "text": "1.7.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.7.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Thiết kế lại toàn diện CarPlay Quick QR theo phong cách Obsidian Stage:**\n  - Bỏ mảng nền trắng lớn gây chói ban đêm; sử dụng nền kính tối thống nhất với quầng sáng dịu theo màu thẻ và **ô QR trắng tinh bo tròn nổi** có vùng tĩnh rộng để camera bắt mã tức thì.\n  - **Thanh chuyển thẻ dạng capsule co gọn vừa nội dung** với active pill kính mờ trượt lò xo mượt, thay icon thẻ ngân hàng sang biểu tượng ngân hàng (`building.columns.fill`).\n  - **Cột trái thoáng và không lặp thông tin:** Bỏ 3 hộp xám xếp chồng trên thẻ Wi-Fi / Custom, hiển thị SSID lớn kèm 1 thanh mật khẩu chạm để hiện/ẩn duy nhất; thẻ VietQR / SEPA / Tip có nút **Xóa** nhanh ngay cạnh số tiền.\n- **Tùy chọn kiểu hiển thị thanh tab Quick QR trong `Median.app`:** Hỗ trợ chuyển trực tiếp 3 chế độ **Chỉ icon**, **Icon & tên** (mặc định) và **Chỉ tên** (cập nhật live lên CarPlay, tương thích ngược 100%)."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.6.2",
