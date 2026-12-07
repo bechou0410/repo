@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.8.0"
+          "text": "1.8.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.8.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Hoạt động ngay cả khi khóa tắt màn hình iPhone:** Ứng dụng chạy chế độ không inject (như Tài xế Green SM, Green SM Merchant...) tiếp tục hiển thị và chạm cảm ứng mượt trên CarPlay khi tắt màn hình điện thoại (chỉ kích hoạt sau lần mở khóa đầu tiên, khi CarPlay đang kết nối thật; giữ nguyên khóa màn hình iPhone và chặn cứng ứng dụng nhạy cảm).\n- **Tự co dãn trọn dải theo thanh chia pane:** Khắc phục lỗi cắt mép phải khi kéo rộng pane trên các ứng dụng Flutter/single-scene; tự khớp kín 100% ở mọi tỉ lệ chia màn hình không viền đen, không chớp đen.\n- **Hỗ trợ ứng dụng đa lớp cửa sổ:** Sửa lỗi màn hình đen trên ứng dụng có lớp nền ẩn (`level < 0`, như Tài xế Green SM) và xếp chồng đúng thứ tự nhiều lớp `CALayerHost`.\n- **Sửa nút “Lấy lại màn hình” trên iOS 18 & tối ưu pin:** Dùng `SBMainWorkspace` để thu hồi pane mượt trên iOS 18; dừng hẳn timer nền (`0 wakeup/s`) khi không có pane không inject hoạt động.\n- **Lưu ý khi cập nhật:** Nên **Respring** sau khi nâng cấp để SpringBoard nạp phiên bản `MedianSpringBoard.dylib` mới."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.8.0",
