@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.8.1"
+          "text": "1.9.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.9.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Màn hình khởi động CarPlay & 5 âm thanh khoang lái studio (ElevenLabs):** Hiệu ứng quầng sáng OLED mượt mà khi kết nối CarPlay (nạp pane song song không làm chậm khởi động, chạm hoặc xoay núm để bỏ qua), kèm 5 âm thanh chào mừng chọn lọc — **CarPlay Bloom** (mặc định), **EV Future Hum**, **Luxury Cabin**, **Analog Horizon**, **Calm Welcome** (và **Im lặng**), hỗ trợ nghe thử và xem trước tỷ lệ CarPlay trực tiếp trong cài đặt Median.\n- **Chế độ Giảm tải hiển thị CarPlay (mặc định Bật):** Tối ưu compositor GPU — thay thế live Gaussian blur bằng lớp mờ nhẹ, bỏ hiệu ứng nhàn rỗi không cần thiết, gắn `shadowPath` cố định và gom chu kỳ timer để giữ khung hình mượt và giảm tải bộ nhớ/nhiệt khi chạy lâu dài.\n- **Ẩn/hiện thanh trạng thái ngang (Toàn màn hình 100%):** Cho phép ẩn hoàn toàn thanh trạng thái ngang 26 pt khi đã ẩn dock dọc để các pane mở rộng tràn viền 100%.\n- **Hiệu ứng đóng/mở Top Bar & thao tác nhanh không cần Sidebar:** Trượt đóng/mở mượt đồng bộ với việc co giãn pane; thu gọn nhanh bằng nút mũi tên lên ngay trên Top Bar hoặc vuốt lên, và mở lại tức thì qua thanh kéo tinh tế ở mép trên cùng (chạm hoặc vuốt xuống) mà không cần mở Sidebar."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.8.1",
