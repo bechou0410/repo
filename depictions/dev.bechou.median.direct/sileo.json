@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.7.1"
+          "text": "1.8.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.8.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Chế độ Zero-Injection Single-Scene Pane (`MedianSpringBoard.dylib`):**\n  - Đưa các ứng dụng iPhone single-scene đang bật chặn inject tweak bằng **Choicy** hoặc **RootHide blacklist** lên khung chia màn hình CarPlay thật của Median mà **không inject bất kỳ dylib nào vào ứng dụng đích**.\n  - Tự động nhận diện cấu hình Choicy (`com.opa334.choicyprefs.plist`) & RootHide (`RootHideConfig.plist`), kèm cơ chế phát hiện runtime dự phòng.\n  - Dựng hình trực tiếp trong pane CarPlay qua `CALayerHost` (không đè Dock, không đè bong bóng Lề), hỗ trợ **chạm trực tiếp qua WindowServer**, **ưu tiên iPhone (Phone-Priority Handback)** tự trả khung về điện thoại khi mở app trên máy và nút **“Lấy lại màn hình”** trên CarPlay.\n  - Giữ nguyên danh sách chặn cứng ứng dụng ngân hàng/nhạy cảm; tuyệt đối không can thiệp cơ chế bảo mật của ứng dụng bên thứ 3.\n- **Lưu ý quan trọng khi nâng cấp `1.7.1` → `1.8.0`:**\n  - Cần **Respring** sau khi cập nhật để SpringBoard nạp `MedianSpringBoard.dylib`.\n  - Nếu đang dùng Choicy, hãy giữ **tắt** mục *Disable Tweak Injection* đối với **SpringBoard** (vẫn có thể bật chặn tweak cho ứng dụng đích bình thường)."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.7.1",
