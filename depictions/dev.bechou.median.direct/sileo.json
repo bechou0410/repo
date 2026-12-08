@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.9.0"
+          "text": "1.9.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.9.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Co giãn tỷ lệ Auto đàn hồi & kéo vách ngăn mượt cho ứng dụng iOS:** Tự động cân bằng tỷ lệ hiển thị và kích thước khung logic cho ứng dụng iPhone/iPad (Zalo, TikTok, Tài xế Green SM...) trên mọi tỷ lệ chia màn hình (35/65, 50/50, 65/35, kéo tự do), kèm hiệu ứng xem trước tỷ lệ mượt ngay khi kéo thanh chia và tự chuyển về `Auto` khi đổi qua lại giữa app CarPlay và app iPhone.\n- **Tương thích sâu ứng dụng iPhone, Flutter/Metal & bản đồ trên iOS 18:** Cấp quyền GPU foreground và làm mới bề mặt không bị cắt đen viền phải khi kéo rộng ứng dụng Flutter/ZeroInject kể cả lúc khóa máy; chống tụt thanh tab dưới của Zalo ở khung rộng, tối ưu bố cục lại danh sách cuộn & hộp thoại popup, đồng thời chuyển tiếp liên kết bản đồ mở từ Zalo/app trong khung sang thẳng Google Maps trên CarPlay.\n- **Trình cắt âm thanh/video khởi động & Màn hình chờ mở ứng dụng:** Cho phép cắt đoạn âm thanh tối đa 6 giây từ tệp nhạc hoặc video trên iPhone để làm âm thanh chào mừng CarPlay, đồng bộ màn hình khởi động theo tiến độ nạp pane và bổ sung màn hình chờ mượt khi mở ứng dụng.\n- **Thanh trạng thái Tự ẩn mượt (Auto-Hide) & làm mới giao diện `Median.app`:** Chuyển đổi sang nút bật/tắt Tự ẩn có hiệu ứng trượt mượt (hỗ trợ đẩy gọn trên Dynamic Island), gom thiết lập Thanh trạng thái vào mục Bố cục và tinh gọn giao diện cài đặt `Median.app`."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.9.0",
