@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.9.1"
+          "text": "1.9.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.9.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Thẻ Median Pro Luxury (\"Dòng Chảy\") & Icon Luxury Pro:** Hiệu ứng 36 sợi vàng lỏng 3D xoay dừng 180° với thân thẻ dày 6pt, mặt sau chi tiết (phiên bản, hạn ngoại tuyến, chữ ký ECDSA P-256), và tự động đổi sang Icon Luxury Pro khi kích hoạt Pro.\n- **API `POST /v1/app/status` ký P-256 độc lập (`median-profile/1`):** Tăng cường bảo mật toàn hệ thống và tách bạch kênh trạng thái thiết bị.\n- **Trung tâm Quản lý nhiệt & Thiết bị + Hỗ trợ trong app:** Bổ sung nút 1 chạm *Áp dụng cấu hình Mát máy*, gộp mục hiệu năng trùng lặp và thêm cổng **Liên hệ hỗ trợ** ngay trong `Median.app`.\n- **Nâng cấp Trackpad, Quick QR & nền tảng mới:** Trackpad bề mặt OLED đen giảm nhiệt kèm rung haptic, thu gọn Quick QR thành thumbnail chạm phóng to, ghim thanh tab phụ Thiết lập xe, cùng nền tảng Motion System, Modular Auto-Detach, Driver Companion và Voice intent router offline."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.9.1",
