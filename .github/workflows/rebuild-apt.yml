@@ -96,3 +96,14 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           sh tools/deploy-cloudflare.sh
+
+      - name: Sync Median storefront & D1 release metadata (optional)
+        if: ${{ env.HAS_STORE_TOKEN == 'true' }}
+        env:
+          HAS_STORE_TOKEN: ${{ secrets.MEDIAN_ADMIN_TOKEN != '' }}
+          MEDIAN_ADMIN_TOKEN: ${{ secrets.MEDIAN_ADMIN_TOKEN }}
+        run: |
+          curl -fsS -X POST "https://median.bechou.dev/api/admin/repo/sync" \
+            -H "Authorization: Bearer ${MEDIAN_ADMIN_TOKEN}" \
+            -H "Content-Type: application/json" \
+            -d '{}'
