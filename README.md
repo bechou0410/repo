@@ -15,7 +15,9 @@ The APT repository for bechou's tweaks (rootless and roothide, iOS 15 to 26) at 
 
 ## Hosting and download counts
 
-The site runs on Cloudflare Pages, project `bechou-repo`, with the custom domain `repo.bechou.dev` (a CNAME at Fastmail to `bechou-repo.pages.dev`). GitHub Pages still publishes the same repository from `main` and can take the domain back by pointing the CNAME at `bechou0410.github.io`.
+The site runs on Cloudflare Pages, project `bechou-repo`, with the custom domain `repo.bechou.dev`. The `bechou.dev` zone's DNS is on Cloudflare, and the Pages project keeps the record `repo` as a proxied CNAME to `bechou-repo.pages.dev`. GitHub Pages still publishes the same repository from `main` and can take the domain back by pointing that CNAME in Cloudflare's DNS at `bechou0410.github.io`.
+
+The workflow that rebuilds the index on push deploys to Cloudflare only when the GitHub repository has the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. Without them, run `tools/deploy-cloudflare.sh` after the workflow's index commit has been pulled, or `repo.bechou.dev` keeps serving the previous release.
 
 APT, Sileo and Zebra fetch a package at `pool/<file>.deb`, relative to the source. On Cloudflare that path runs `functions/pool/[file].js`, which serves the file and adds one to the count for its package, version and package manager (named from the User-Agent: Sileo, Zebra, Cydia, Installer, APT, a browser, or other). Only a request for the whole file or its first bytes counts. No address or device detail is stored. The counts live in the D1 database `bechou-repo-downloads` (`migrations/0001_downloads.sql`). `GET /api/downloads` returns them as `{packages: {<id>: {total, clients}}}`, and `assets/downloads.js` shows them on the pages once a package has been downloaded at least once.
 
