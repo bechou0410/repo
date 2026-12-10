@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.10.0"
+          "text": "1.10.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.10.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Home Bridge mở đúng kích thước ngay từ đầu:** App iPhone mở từ màn hình chính CarPlay không còn vẽ nhỏ ở góc rồi nhảy kích thước. Màn chờ của Median che bước cân chỉnh khung và rút ngay khi khung đã đúng ô, tối đa 5 giây như ô trong trang Median.\n- **Home Bridge đồng bộ với trang Median:** Dùng chung lớp kính, logo và quy tắc tỉ lệ theo từng app. Tỉ lệ chỉnh tay trên xe được lưu vào Tinh chỉnh theo từng app và giữ nguyên khi mở lại. Khi Zero-Inject không gắn được, app tự chuyển sang cầu nối thay vì để ô đen.\n- **Chọn cách hiển thị cho từng app iPhone:** Trong `Median.app` › Tinh chỉnh theo từng app, chọn Tự động, Zero-Inject (không can thiệp vào app) hoặc Cầu nối Median cho từng app.\n- **Mọi ô hiện app theo cùng một quy tắc:** Ô app CarPlay, app iPhone và Zero-Inject chỉ hiện app khi đã cân chỉnh xong, không lộ app ở kích thước SpringBoard chưa xác nhận.\n- **Nhẹ hơn khi chạy:** Cấu hình Zero-Inject chỉ được đọc lại khi file thay đổi.\n- **Đủ 8 ngôn ngữ:** Màn Tinh chỉnh theo từng app đã được dịch đầy đủ."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.10.0",
