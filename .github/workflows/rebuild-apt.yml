@@ -88,14 +88,16 @@ jobs:
           git push origin main
           echo "changed=true" >> "$GITHUB_OUTPUT"
 
-      - name: Deploy Cloudflare Pages mirror (optional)
+      # repo.bechou.dev is served by Cloudflare Pages: without this step it keeps the previous release.
+      - name: Deploy to Cloudflare Pages (repo.bechou.dev)
         if: ${{ env.HAS_CF == 'true' }}
         env:
           HAS_CF: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          sh tools/deploy-cloudflare.sh
+          npm install --global --no-fund --no-audit wrangler@4
+          bash tools/deploy-cloudflare.sh
 
       - name: Sync Median storefront & D1 release metadata (optional)
         if: ${{ env.HAS_STORE_TOKEN == 'true' }}
