@@ -3,21 +3,21 @@ Label: bechou beta
 Suite: beta
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm64 iphoneos-arm64e
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Bản thử tweak của bechou cho một nhóm nhỏ, trước khi lên repo.bechou.dev (rootless và roothide).
 MD5Sum:
- d41d8cd98f00b204e9800998ecf8427e 0 Packages
- 30e29cd524fe52e138bb5ab076178f42 20 Packages.gz
- 4059d198768f9f8dc9372dc1c54bc3c3 14 Packages.bz2
- 8dc5aea5b03dff8595f096f9e368e888 32 Packages.xz
+ 2960a93356158cd8b1f3666a2213f52e 2645 Packages
+ ceb82ed7916781552501389a32f742a6 967 Packages.gz
+ b6d61b99171b0db28fca69cf1b8c0a8c 1194 Packages.bz2
+ 7ad273baaf1f280cd937b8118b646418 1032 Packages.xz
 SHA1:
- da39a3ee5e6b4b0d3255bfef95601890afd80709 0 Packages
- 29149c87a05647db84a20b2ee8aa1326cbcebd60 20 Packages.gz
- 64a543afbb5f4bf728636bdcbbe7a2ed0804adc2 14 Packages.bz2
- 9746882f4236fa1c3a8f86be2f1d9c46680c0b10 32 Packages.xz
+ eaf560d2def45856084460e17513e334ecfe1515 2645 Packages
+ 9de5c5319f2e82d82f72e46d4554bf84f903c89d 967 Packages.gz
+ f8084c460e21f17349b72154f2684dfc4c337a31 1194 Packages.bz2
+ 0ff6c4697023cf40e5f55257fab252270a37702f 1032 Packages.xz
 SHA256:
- e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 Packages
- f1b651238a58fe290baec6c5e32f3bdb1943dd2bd582f02569231f7a757c7837 20 Packages.gz
- d3dda84eb03b9738d118eb2be78e246106900493c0ae07819ad60815134a8058 14 Packages.bz2
- 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275 32 Packages.xz
+ 2ede2c7651d17d1f95dd66c4c8b7956b97cef241c9d6a98866f6f5386280b4a3 2645 Packages
+ 0f1882f7d2e78ca500de7088d54e5257b80e6311b79ea86e9b1ac96dda4259b1 967 Packages.gz
+ d2fce5a052b59a55264d7b44bb6da93356da3b5323623f9064d3036dbbdc4be3 1194 Packages.bz2
+ 9f214b5962a18647d2cf8d855fbe1edd377b3b0d16a49642e1e1530f1f5d0c61 1032 Packages.xz
