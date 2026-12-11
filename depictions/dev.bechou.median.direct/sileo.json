@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.10.1"
+          "text": "1.10.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.10.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Ô app iPhone không còn đen trên iOS 15–17:** Median chờ cầu nối trong app báo sẵn sàng rồi mới hiện app vào ô, ví dụ YouTube không còn đen ở cả 3 ô.\n- **Dự phòng Zero-Inject đọc đúng tín hiệu:** Median chỉ chuyển sang Zero-Inject khi app thật sự thiếu cầu nối.\n- **iOS 18: app thiếu cầu nối không còn để ô đen:** Sau khoảng 4 giây, Median tự chuyển app đó sang Zero-Inject; màn chờ che tới lúc đó.\n- **Cập nhật êm hơn:** App đã mở từ trước khi cập nhật, vẫn chạy cầu nối của bản cũ, không bị chuyển nhầm sang Zero-Inject.\n- **Cài đặt nói rõ vì sao một tính năng đang tắt:** Nêu tên tính năng cha đang tắt, hoặc nói bằng lời thường khi iOS này chưa hỗ trợ tính năng đó."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.10.1",
