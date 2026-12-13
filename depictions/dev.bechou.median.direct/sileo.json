@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**CarPlay đa khung cho iPhone.** Median biến màn hình xe thành không gian chia 2 hoặc 3 khung toàn chiều cao cho iPhone jailbreak iOS 15–18 (rootless `arm64` và roothide `arm64e`).\n\n- **CarPlay Quick QR đa quốc gia (Mới ở 1.2.0):** Tạo và chiếu mã QR offline ngay trên màn hình xe — hỗ trợ **VietQR kèm 52 logo ngân hàng**, Wi-Fi xe hơi, SEPA/Tip quốc tế và QR tùy chỉnh.\n- **Co-Pilot cho ghế phụ & Trackpad OLED 60Hz:** Mở ứng dụng/điều khiển nhanh từ ghế phụ qua Co-Pilot; biến màn hình OLED iPhone thành bàn di chuột 60Hz với con trỏ nổi và gõ bàn phím trực tiếp lên CarPlay.\n- **Dynamic Island nổi thông minh & đồng bộ Lề:** 3 kích cỡ chuẩn gọn gàng, tự ẩn thông minh và vuốt lên để thu gọn; hiển thị bìa nhạc, sóng âm 6 cột ở viền trên và tự chừa vùng an toàn không đè bong bóng của Lề.\n- **Sidebar kính mờ Liquid Glass & Vách chia đa năng:** Xem trước trực tiếp các khung đang mở, đổi tỉ lệ 1 chạm, đảo vị trí khung ngay trên vách chia, ẩn/hiện Dock và chỉnh DPI theo từng đầu xe kèm tự hoàn tác an toàn 15 giây.\n- **Lái xe An toàn, Auto-Kill, Riêng tư 1 chạm & Zero-Impact:** Kiểm soát nội dung khi đang di chuyển, tự đóng ứng dụng CarPlay khi rút cáp (giữ nguyên cuộc gọi), làm mờ tức thì khung cá nhân; bỏ qua hoàn toàn ứng dụng ngân hàng, Email và SSO doanh nghiệp.\n\n**Dùng thử 14 ngày Pro miễn phí** — tự chuyển về bản Lite miễn phí sau 14 ngày, không cần thẻ. Mua mã kích hoạt Pro trọn đời (`199.000đ` / máy hoặc Combo 3 máy `399.000đ` qua VietQR) hoặc lô đại lý CarPlay Box tại [median.bechou.dev](https://median.bechou.dev/).\n\n*Quyền riêng tư: kích hoạt chỉ gửi mã băm thiết bị và phiên bản ứng dụng qua HTTPS tới `license.bechou.dev`; không lưu trữ hay theo dõi dữ liệu cá nhân.*",
+          "markdown": "**CarPlay đa khung cho iPhone.** Median chia màn hình xe thành 2 hoặc 3 ô cao trọn màn hình cho iPhone jailbreak iOS 15–18 (rootless `arm64` và roothide `arm64e`).\n\n- **Giao diện mới trên xe (2.0.0):** Một trình điều khiển gọn với ba thẻ Màn xe, Bố cục và Lái xe: đổi app từng ô, kéo chỉnh cỡ app, đổi bố cục, chọn chế độ lái, Dịu mắt, Riêng tư, Mã QR và ẩn dock.\n- **Dynamic Island trên xe:** Hiện khi có nhạc từ app ngoài ô hoặc có cảnh báo, còn lại ẩn hẳn. Chạm để mở trình phát; chạm bìa hoặc tên bài để mở tạm app đang phát. Tự chừa chỗ cho bong bóng của Lề.\n- **App iPhone trong ô và trên màn hình CarPlay:** Mở app iPhone như YouTube hay trình duyệt cạnh bản đồ, hoặc đưa thẳng ra màn hình chính của xe.\n- **CarPlay Quick QR:** Hiện mã QR ngoại tuyến ngay trên màn hình xe: VietQR kèm logo ngân hàng, Wi-Fi xe, SEPA, tiền tip và mã tuỳ chỉnh.\n- **Phụ lái, Trackpad và bàn phím:** Người ngồi cạnh đổi bài, gửi điểm đến, dùng iPhone làm bàn di chuột và bàn phím cho màn hình xe.\n- **An toàn và riêng tư:** Khoá chỉnh sửa khi xe chạy, làm mờ ô cá nhân bằng một chạm, tự đóng app khi rút cáp (giữ cuộc gọi). Các app ngân hàng, ví, mật khẩu và email phổ biến bị loại ra.\n\n**Dùng thử 14 ngày Pro miễn phí** — tự chuyển về bản Lite miễn phí sau 14 ngày, không cần thẻ. Mua mã kích hoạt Pro trọn đời (`199.000đ` / máy hoặc Combo 3 máy `399.000đ` qua VietQR) hoặc lô đại lý CarPlay Box tại [median.bechou.dev](https://median.bechou.dev/).\n\n*Quyền riêng tư: khi kích hoạt và khi hỏi tin mới, app gửi phiên bản app, phiên bản iOS và ngôn ngữ qua HTTPS tới `license.bechou.dev`; khi kích hoạt gửi thêm mã băm của thiết bị. UDID gốc không rời máy.*",
           "useSpacing": true
         },
         {
@@ -19,28 +19,24 @@
           "itemSize": "{256, 144}",
           "screenshots": [
             {
-              "url": "https://repo.bechou.dev/assets/median/shot-sidebar.jpg",
-              "accessibilityText": "Sidebar kính mờ Liquid Glass với xem trước trực tiếp và nút đổi tỉ lệ 1 chạm"
+              "url": "https://repo.bechou.dev/assets/median/shot-2-panel.jpg",
+              "accessibilityText": "Trình điều khiển mở trên ô Nhạc, thẻ Màn xe với hai ô thu nhỏ"
             },
             {
-              "url": "https://repo.bechou.dev/assets/median/shot-2pane.jpg",
-              "accessibilityText": "Chia 2 khung toàn màn hình ẩn Dock: Bản đồ Đà Nẵng và Apple Music"
+              "url": "https://repo.bechou.dev/assets/median/shot-2-two-panes.jpg",
+              "accessibilityText": "Hai ô: Nhạc và Lịch, biểu tượng Median ở mép ô"
             },
             {
-              "url": "https://repo.bechou.dev/assets/median/shot-island.jpg",
-              "accessibilityText": "Dynamic Island nổi hiển thị nhạc đang phát trên nền Bản đồ và Spotify"
+              "url": "https://repo.bechou.dev/assets/median/shot-2-layouts.jpg",
+              "accessibilityText": "Thẻ Bố cục với năm kiểu chia ô và nút ghim"
+            },
+            {
+              "url": "https://repo.bechou.dev/assets/median/shot-2-drive.jpg",
+              "accessibilityText": "Thẻ Lái xe với ba chế độ Cơ bản, Gia đình và Dịch vụ"
             },
             {
               "url": "https://repo.bechou.dev/assets/median/shot-3pane.jpg",
               "accessibilityText": "Chia 3 cột cân đối không cắt chữ: Bản đồ, Nhạc và Thời tiết"
-            },
-            {
-              "url": "https://repo.bechou.dev/assets/median/shot-weather.jpg",
-              "accessibilityText": "Bản đồ song song ứng dụng Thời tiết iPhone đầy đủ dự báo"
-            },
-            {
-              "url": "https://repo.bechou.dev/assets/median/shot-dpi85.jpg",
-              "accessibilityText": "Độ sắc nét DPI 85% kèm thanh tự hoàn tác an toàn 15 giây"
             },
             {
               "url": "https://repo.bechou.dev/assets/median/shot-privacy.jpg",
@@ -54,7 +50,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.10.3"
+          "text": "2.0.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +85,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.0.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Trình điều khiển mới:** Mở từ biểu tượng Median ở mép ô. Ba thẻ Màn xe, Bố cục, Lái xe; ô thu nhỏ là hình sống của app, kéo để chỉnh cỡ app tới từng 1 %.\n- **Dynamic Island mới:** Cao gọn theo tỉ lệ 1 : 2 : 4, không có gì thì ẩn hẳn. Chạm mở trình phát có bìa, thời gian và ba nút; chạm bìa hoặc tên bài mở tạm app đang phát bên cạnh ô chính.\n- **Bo góc khớp nhau trên mọi màn xe:** Góc ô và góc trình điều khiển tính theo cùng một tỉ lệ, màn thấp hay cao đều cân.\n- **Thanh trạng thái và lưới app vẽ lại:** Thanh trạng thái hiện khi ẩn dock, có giờ, sóng, pin, thời tiết và đồng hồ chuyến.\n- **Chế độ lái:** Cơ bản, Gia đình và Dịch vụ, đổi trên xe hoặc bằng Phím tắt (Pro).\n- **Tự phát lại nhạc:** Clip ở ô khác chen tiếng dưới 60 giây thì nhạc tự phát tiếp. Mặc định tắt (Pro).\n- **Lệnh giọng nói:** Tiếng Việt và tiếng Anh, nhận dạng ngay trên iPhone (Pro).\n- **Ô mật khẩu chỉ gõ trên iPhone:** Bàn phím của Median trên xe không nhận mật khẩu nữa.\n- **Loại thêm nhiều app nhạy cảm khỏi ô:** Danh sách ngân hàng, ví, chứng khoán, VNeID, quản lý mật khẩu và email được cập nhật theo mã app thật.\n- **Khoá khi xe chạy chặt hơn:** Danh sách app mở sẵn từ lúc đỗ cũng không đổi được app khi xe đã lăn bánh.\n- **Nút Điện thoại và nút tuỳ chọn luôn hiện trên trang:** Bỏ lựa chọn \"Khi mở thanh bên\" vì giao diện mới không còn cột nút đó."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.10.3",
