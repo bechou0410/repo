@@ -54,7 +54,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "1.10.2"
+          "text": "1.10.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -89,6 +89,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.10.3",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Sửa lỗi ô app iPhone trống khi nối lại xe:** Rút xe rồi nối lại lúc YouTube còn chạy thì ô có hình lại ngay, không cần tắt app trên điện thoại.\n- **Mở app trước khi nối xe:** App đã từng hiện trong ô vẫn lên hình khi bạn mở nó trên điện thoại rồi mới nối xe. Ở lần nối xe đầu tiên sau khi cập nhật, có thể vẫn cần tắt hẳn app một lần.\n- **Nút Điện thoại của Home Bridge:** Chạm để mở app Điện thoại, giữ để gọi số gọi nhanh.\n- **Dễ đọc hơn khi bật Giảm tải hiển thị CarPlay:** Nền thanh bên, viên giữa và các bảng phủ kín, không còn lộ chữ của app phía sau."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.10.2",
