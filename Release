@@ -7,17 +7,17 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Tweak của bechou cho iPhone đã jailbreak (rootless, roothide và rootful).
 MD5Sum:
- dd4e08bc4bd1b45704a808b14f4985b7 7494 Packages
- 4c9a73e7d8abd56445fd6571a45f0289 2003 Packages.gz
- 52a13f676691307c7de59a8e8776d5cd 2445 Packages.bz2
- 5e206ec6200eccb3f50e04c9decba98c 1980 Packages.xz
+ 49374dc811eeadf1d9b8925557c522fc 7494 Packages
+ acad53cc9a1eb1039911852e54852a61 2007 Packages.gz
+ 4f13c19d8743c6fc5f5c66b9bbde0f4b 2450 Packages.bz2
+ ebfd8d6bade350f0f179a44d9e7ed9d3 1980 Packages.xz
 SHA1:
- 757ff65ddb9b11865fcf9c71b7037c292f02c5a9 7494 Packages
- 2be230c014453945fc4ddc1f7616a98f5fb79be0 2003 Packages.gz
- 03d3c020a7153ab361b74c7dd840966438033f54 2445 Packages.bz2
- 1d19fc171ab1a84c8c87d3a9b7382c41f03fbb14 1980 Packages.xz
+ eb5cf3ae9b19e57cbb1aed3215a707f4f31c48bc 7494 Packages
+ a1a3678f9f183af113306feb08bfb3b6358870f8 2007 Packages.gz
+ 55fa11f74304ca7de151bd7711161b61f0cac9fe 2450 Packages.bz2
+ 7beaa8f1c56cb76e09e4c4428ddaeb95f51f65d8 1980 Packages.xz
 SHA256:
- 764b45a76b81aa7924971abae19b758798b36af9ffca0d6687f0de22ace745fc 7494 Packages
- 2c3b44468e19db82151b538cadac20e9ca4299ef85819ec06fef8601d61e9833 2003 Packages.gz
- 67976b55a4b658487a2744c0f88b1df5e3ade2d799056a7609fa065e31228777 2445 Packages.bz2
- e40928b4017ef4ffacdc5993ce0010c8863d9c7cda2f803c727937752bd07b79 1980 Packages.xz
+ a6f16c5027049d1b57b5af23cf3c308c99c93c2e41b7ec28528decbf8e8cedbc 7494 Packages
+ 8d84cdfffc1020ef85d4ab1450283ab8fd19aa3f1793635bbf0b30d40a1d9663 2007 Packages.gz
+ ace24bf3c87387192a68b7c5b0ff59d090db41e2d43be3f02f42bf00a69ba063 2450 Packages.bz2
+ 7609319cf3d3ecd63d803802241c166f8260dc86a60c8edd271b0af21d8831ba 1980 Packages.xz
