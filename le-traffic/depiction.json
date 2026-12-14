@@ -54,7 +54,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Phiên bản",
-     "text": "0.2.6"
+     "text": "0.2.7"
     },
     {
      "class": "DepictionTableTextView",
@@ -83,6 +83,17 @@
    "tabname": "Thay đổi",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionSubheaderView",
+     "title": "0.2.7",
+     "useBoldText": true,
+     "useBottomMargin": false
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "useSpacing": true,
+     "markdown": "- **Hợp với giao diện mới của Median 2.0.0:** khi bảng điều khiển của Median mở ra che góc bạn đặt bubble, bubble chuyển sang góc trống gần nhất thay vì lơ lửng giữa màn, rồi tự về chỗ cũ khi bảng đóng. Vị trí bạn đã chọn không đổi.\n- **Bo góc theo ô:** bubble nằm ở góc ô nào thì bo theo góc ô đó, không còn góc vuông thò ra ngoài. Cần Median 2.0.0.\n- **Ẩn dock trên iOS 15 đến 17:** bubble sát mép ô khi Median ẩn dock, không còn chừa khoảng trống bằng bề ngang của dock.\n- Không dùng Median thì không có gì thay đổi. Sau khi cập nhật: respring."
+    },
     {
      "class": "DepictionSubheaderView",
      "title": "0.2.6",
