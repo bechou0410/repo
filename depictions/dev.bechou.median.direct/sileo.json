@@ -10,7 +10,7 @@
       "views": [
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**CarPlay đa khung cho iPhone.** Median chia màn hình xe thành 2 hoặc 3 ô cao trọn màn hình cho iPhone jailbreak iOS 15–18 (rootless `arm64` và roothide `arm64e`).\n\n- **Giao diện mới trên xe (2.0.0):** Một trình điều khiển gọn với ba thẻ Màn xe, Bố cục và Lái xe: đổi app từng ô, kéo chỉnh cỡ app, đổi bố cục, chọn chế độ lái, Dịu mắt, Riêng tư, Mã QR và ẩn dock.\n- **Dynamic Island trên xe:** Hiện khi có nhạc từ app ngoài ô hoặc có cảnh báo, còn lại ẩn hẳn. Chạm để mở trình phát; chạm bìa hoặc tên bài để mở tạm app đang phát. Tự chừa chỗ cho bong bóng của Lề.\n- **App iPhone trong ô và trên màn hình CarPlay:** Mở app iPhone như YouTube hay trình duyệt cạnh bản đồ, hoặc đưa thẳng ra màn hình chính của xe.\n- **CarPlay Quick QR:** Hiện mã QR ngoại tuyến ngay trên màn hình xe: VietQR kèm logo ngân hàng, Wi-Fi xe, SEPA, tiền tip và mã tuỳ chỉnh.\n- **Phụ lái, Trackpad và bàn phím:** Người ngồi cạnh đổi bài, gửi điểm đến, dùng iPhone làm bàn di chuột và bàn phím cho màn hình xe.\n- **An toàn và riêng tư:** Khoá chỉnh sửa khi xe chạy, làm mờ ô cá nhân bằng một chạm, tự đóng app khi rút cáp (giữ cuộc gọi). Các app ngân hàng, ví, mật khẩu và email phổ biến bị loại ra.\n\n**Dùng thử 14 ngày Pro miễn phí** — tự chuyển về bản Lite miễn phí sau 14 ngày, không cần thẻ. Mua mã kích hoạt Pro trọn đời (`199.000đ` / máy hoặc Combo 3 máy `399.000đ` qua VietQR) hoặc lô đại lý CarPlay Box tại [median.bechou.dev](https://median.bechou.dev/).\n\n*Quyền riêng tư: khi kích hoạt và khi hỏi tin mới, app gửi phiên bản app, phiên bản iOS và ngôn ngữ qua HTTPS tới `license.bechou.dev`; khi kích hoạt gửi thêm mã băm của thiết bị. UDID gốc không rời máy.*",
+          "markdown": "**CarPlay đa khung cho iPhone.** Median chia màn hình xe thành 2 hoặc 3 ô cao trọn màn hình cho iPhone jailbreak iOS 15–18 (rootless `arm64` và roothide `arm64e`).\n\n- **Giao diện mới trên xe (2.0.0):** Một trình điều khiển gọn với ba thẻ Màn xe, Bố cục và Lái xe: đổi app từng ô, kéo chỉnh cỡ app, đổi bố cục, chọn chế độ lái, Dịu mắt, Riêng tư, Mã QR và ẩn dock.\n- **Dynamic Island trên xe:** Hiện khi có nhạc từ app ngoài ô hoặc có cảnh báo, còn lại ẩn hẳn. Chạm để mở trình phát; chạm bìa hoặc tên bài để mở tạm app đang phát. Tự chừa chỗ cho bong bóng của Lề.\n- **Bố cục của riêng bạn:** Lưu tới 8 bố cục, đặt tên ngay trên xe và chọn một bố cục tự mở mỗi lần xe khởi động.\n- **App iPhone trong ô và trên màn hình CarPlay:** Mở app iPhone như YouTube hay trình duyệt cạnh bản đồ, hoặc đưa thẳng ra màn hình chính của xe.\n- **CarPlay Quick QR:** Hiện mã QR ngoại tuyến ngay trên màn hình xe: VietQR kèm logo ngân hàng, Wi-Fi xe, SEPA, tiền tip và mã tuỳ chỉnh.\n- **Phụ lái, Trackpad và bàn phím:** Người ngồi cạnh đổi bài, gửi điểm đến, dùng iPhone làm bàn di chuột và bàn phím cho màn hình xe.\n- **An toàn và riêng tư:** Khoá chỉnh sửa khi xe chạy, làm mờ ô cá nhân bằng một chạm, tự đóng app khi rút cáp (giữ cuộc gọi). Các app ngân hàng, ví, mật khẩu và email phổ biến bị loại ra.\n\n**Dùng thử 14 ngày Pro miễn phí** — tự chuyển về bản Lite miễn phí sau 14 ngày, không cần thẻ. Mua mã kích hoạt Pro trọn đời (`199.000đ` / máy hoặc Combo 3 máy `399.000đ` qua VietQR) hoặc lô đại lý CarPlay Box tại [median.bechou.dev](https://median.bechou.dev/).\n\n*Quyền riêng tư: khi kích hoạt và khi hỏi tin mới, app gửi phiên bản app, phiên bản iOS và ngôn ngữ qua HTTPS tới `license.bechou.dev`; khi kích hoạt gửi thêm mã băm của thiết bị. UDID gốc không rời máy.*",
           "useSpacing": true
         },
         {
@@ -50,7 +50,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "2.0.0"
+          "text": "2.0.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -85,6 +85,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.0.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **App iPhone trên màn hình chính CarPlay từ iOS 15:** Trước chỉ có từ iOS 18.4, nay chạy cả trên iOS 15 đến 17. Đã đo trên iOS 16.7; iOS 15 và 17 chưa có máy để đo (Pro).\n- **Một trình điều khiển cho cả app đó:** Đổi sang app khác, chỉnh cỡ, mở bố cục hoặc về trang Median ngay trong app.\n- **Trang chọn bố cục:** Khi chưa có bố cục nào chạy, Median đưa năm kiểu chia ô, bố cục vừa chạy và các bố cục đã lưu.\n- **Đặt tên bố cục trên xe:** Có bàn phím Telex và tên gợi ý theo app, giờ và ngày trong tuần.\n- **Lưu tới 8 bố cục:** Đổi tên, ghim, xoá có hoàn tác. Đủ 8 thì Median nhắc xoá bớt, không ghi đè bố cục cũ (Pro).\n- **Khi lên xe:** Bố cục được đánh dấu mở mỗi lần xe khởi động, ưu tiên hơn \"Mở lại như cũ\".\n- **Ba tỉ lệ chia ô:** 2:1, 1:1 và 1:2 bằng một chạm (Lite có 1:1). Thẻ app trong trình điều khiển to bằng nhau để dễ bấm.\n- **Chặn app khác chạm giả lên màn xe:** Thao tác từ trackpad và bàn phím iPhone đi qua kênh riêng mà app khác không gửi vào được.\n- **Giữ cỡ hiển thị:** Cỡ đã chọn không còn về 100 % khi CarPlay bị tắt ngang.\n- **Khoá khi xe chạy:** Chỉnh cỡ app mở từ màn hình chính CarPlay giờ cũng bị khoá, như trên trang Median. Ghế phụ mở khoá như cũ.\n- **Trackpad:** Chạm ra ngoài trình điều khiển thì trình điều khiển đóng lại."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "2.0.0",
