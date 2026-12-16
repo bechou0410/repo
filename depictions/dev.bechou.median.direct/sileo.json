@@ -50,7 +50,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "2.1.0"
+          "text": "2.1.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -85,6 +85,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.1.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Sửa lỗi màn đen khi đổi app CarPlay sang giao diện iOS trên iOS 18+:** Bọc an toàn lỗi UIKit `CPTemplateApplicationScene` (`-_enhancedWindowingEnabled` / `-screen`) dưới chế độ Zero-Inject giúp Google Maps, Waze, VIETMAP LIVE, Podcasts, YouTube Music... chạy mượt khi chuyển sang giao diện iOS."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "2.1.0",
