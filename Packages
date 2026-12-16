@@ -111,7 +111,7 @@ SHA256: fd8fc9f8cdbf2d5e4ba04bc710ffb26388063ae37fb63907f25d4c50097cfda9
 
 Package: dev.bechou.median.direct
 Name: Median
-Version: 2.0.1
+Version: 2.1.0
 Architecture: iphoneos-arm64
 Description: CarPlay split-screen workspace with 2 or 3 panes, CarPlay Quick QR (offline Car Wi-Fi, VietQR, SEPA/Tip & Custom QR), iPhone Trackpad & Live Keyboard remote, Le live speed merge, Safe Drive Auto-Focus, custom display DPI scaling, per-car profiles, thermal protection, and privacy mode. Hardware-verified on iOS 18.4-18.6.2 (Dopamine-roothide); other iOS 15+ builds use runtime method audit with automatic safe fallback. Try the 14-day free Pro trial before purchasing. Privacy: activation sends a hashed device ID, the app and iOS versions and the app language over HTTPS; the raw UDID never leaves your device.
 Homepage: https://median.bechou.dev
@@ -122,16 +122,16 @@ Author: bechou
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Conflicts: dev.bechou.median
-Installed-Size: 14268
-Filename: pool/dev.bechou.median.direct_2.0.1_iphoneos-arm64.deb
-Size: 2787680
-MD5sum: 0e1000b6fec91713730fee00a9c0d5db
-SHA1: 9315f766a2a2759b0d4479a5d2be6c5ba54bf33b
-SHA256: 28ce2fc42c504704285f18e1ea810d6ef03a0c86799cd3c7cacf0dbfc9a6d23d
+Installed-Size: 14416
+Filename: pool/dev.bechou.median.direct_2.1.0_iphoneos-arm64.deb
+Size: 2842664
+MD5sum: e3506536ee752aea3702e21b5c7cbcf7
+SHA1: 55d058534a1f6530c7c23287fd793c3d4c1eafd5
+SHA256: 5e05a3047fbb7fc0e908b275c1bde07b20387537da1034187dcbe42946e3fe01
 
 Package: dev.bechou.median.direct
 Name: Median
-Version: 2.0.1
+Version: 2.1.0
 Architecture: iphoneos-arm64e
 Description: CarPlay split-screen workspace with 2 or 3 panes, CarPlay Quick QR (offline Car Wi-Fi, VietQR, SEPA/Tip & Custom QR), iPhone Trackpad & Live Keyboard remote, Le live speed merge, Safe Drive Auto-Focus, custom display DPI scaling, per-car profiles, thermal protection, and privacy mode. Hardware-verified on iOS 18.4-18.6.2 (Dopamine-roothide); other iOS 15+ builds use runtime method audit with automatic safe fallback. Try the 14-day free Pro trial before purchasing. Privacy: activation sends a hashed device ID, the app and iOS versions and the app language over HTTPS; the raw UDID never leaves your device.
 Homepage: https://median.bechou.dev
@@ -142,9 +142,9 @@ Author: bechou
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Conflicts: dev.bechou.median
-Installed-Size: 14268
-Filename: pool/dev.bechou.median.direct_2.0.1_iphoneos-arm64e.deb
-Size: 2787804
-MD5sum: 5d4b544ca56f0b7f3126edb7db77d8b9
-SHA1: f08fd2db67ea14d28c73ee32823cdd2bcd8203a0
-SHA256: 23777def93c7e6469b4f210f9e5d098ede4113c963fefebe8ba191a9b4ba0a8e
+Installed-Size: 14416
+Filename: pool/dev.bechou.median.direct_2.1.0_iphoneos-arm64e.deb
+Size: 2842632
+MD5sum: 0b907b99719dd743da00eeaa051c5dae
+SHA1: a3be8f4d033166f54990af1caf55585ca4f242fc
+SHA256: 4c023f986613e01e7563604e07fa60ef22c1fb64c5c24eeaf0b815d455cc86a3

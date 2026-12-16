@@ -50,7 +50,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "2.0.1"
+          "text": "2.1.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -85,6 +85,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.1.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Trình điều khiển kính mờ Liquid Glass mới:** Kết hợp thanh điều khiển nổi gọn gàng kiểu 1.x với đầy đủ tính năng 2.x, hiệu ứng mở/đóng morph từ logo, 3 thẻ Đang mở · Bố cục · Lái xe (làn đường 3D) và thanh công cụ phụ có nút Dịu mắt, Riêng tư, Lái an toàn, Mã QR và Điện thoại.\n- **Chuyển app CarPlay sang giao diện iOS ngay trên xe:** Nút chuyển nhanh `[ CarPlay | Giao diện iOS ]` ngay trên danh sách chọn app — chạy mượt Apple Music, Google Maps, VIETMAP LIVE, Waze, Podcasts, YouTube Music trên cả iOS 15–17 và iOS 18+.\n- **Tái thiết kế toàn diện Median.app & Tài liệu 9 ngôn ngữ:** Bảng điều khiển nhanh 2×2 đồng bộ với CarPlay, danh sách app hiện icon thật, thẻ Pro mới tiết kiệm hiệu năng, âm thanh khởi động nâng lên 20 giây, thanh tiến trình mượt 60fps và cổng hướng dẫn mới tại `median.bechou.dev/docs/`.\n- **Tự động giữ mát máy theo nhiệt độ:** Tự chuyển sang chế độ nhẹ khi máy nóng và giữ ổn định đến khi nhiệt độ về ngưỡng an toàn."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "2.0.1",
