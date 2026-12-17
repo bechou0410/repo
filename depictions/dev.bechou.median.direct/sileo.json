@@ -50,7 +50,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Phiên bản",
-          "text": "2.1.1"
+          "text": "2.1.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -85,6 +85,20 @@
       "tabname": "Thay đổi",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.1.2",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "useSpacing": true,
+          "markdown": "- **Chuyển giao diện CarPlay và iOS** ổn định hơn. Nếu không mở được giao diện mới, Median thử khôi phục giao diện trước đó.\n- **Bản đồ khi khóa iPhone** tiếp tục cập nhật trên các phiên bản Google Maps, Apple Maps, VIETMAP LIVE, AI Maps và GOFA đã thử nghiệm.\n- **YouTube** giảm nguy cơ bị thoát khi chuyển bài ở màn hình chính CarPlay. Median có thể thử nối lại hình ảnh khi video vẫn phát. Một số trường hợp đứng hình vẫn đang được kiểm tra.\n- **Cài đặt** hiển thị tên ứng dụng trong bố cục đã lưu chính xác hơn và bổ sung bản dịch cho các thông báo trạng thái."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "2.1.1",
