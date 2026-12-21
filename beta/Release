@@ -8,16 +8,16 @@ Components: main
 Description: Bản thử tweak của bechou cho một nhóm nhỏ, trước khi lên repo.bechou.dev (rootless và roothide).
 MD5Sum:
  2b6c865f7f4146bf0cf898b8eb7a91e0 4661 Packages
- a91bbfbfabf89340231f0e3660d154a4 1491 Packages.gz
+ 5aa7fc73bf28371213fe00574bf5de1f 1491 Packages.gz
  2ac52de78c9bddf55162ca76afa30591 1798 Packages.bz2
  fe81e31681841ce545bdb7024f6054e4 1508 Packages.xz
 SHA1:
  6c788e0a159b8aebe7330622123488fc5aa13b23 4661 Packages
- 7141b3d752c808f0ac55b56c121df405a7faf7a2 1491 Packages.gz
+ 37d56a0c21ae5cd8c29a3939fd2f62f2ab3c63df 1491 Packages.gz
  85305f5d13da35cbb8ca8e9b6e0648aa42e0511f 1798 Packages.bz2
  15145e54ac30d63b792e036a540c6c0ffabb55f7 1508 Packages.xz
 SHA256:
  0e0eebe347bb217cac2c0e9c9ddd5fe73fb62604a42c15f3ed80e23693c5f9e7 4661 Packages
- 9e95ccef1e9e804f506c5cc64841f4c07977ec0ed80cac6523e3b04c23ef6bfb 1491 Packages.gz
+ fe03045cad47aaa5d09d8a03676a925f079ec66cc8593743697749a735c306e8 1491 Packages.gz
  d30c4da6c788f382d50f13d2d63570a79e9b97bb00519d2c5ef7f7c3008af15e 1798 Packages.bz2
  ec83bedc82810b88003e20bbe50cf1ebfb34366ec09676046c8c3672c92f205a 1508 Packages.xz
