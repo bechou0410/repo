@@ -1,3 +1,45 @@
+Package: dev.bechou.le
+Name: Lề
+Description: Tốc độ, biển giới hạn, biển báo và làn đường trên CarPlay, từ VietMap Live, GOFA hoặc Waze: bubble nổi trên mọi màn hình và thẻ trong Google Maps.
+Maintainer: bechou
+Author: bechou
+Section: Tweaks
+Depiction: https://repo.bechou.dev/le-traffic
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
+Replaces: org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
+Architecture: iphoneos-arm64
+Version: 0.2.8~beta1
+Installed-Size: 5948
+SileoDepiction: https://repo.bechou.dev/le-traffic/depiction.json
+Icon: https://repo.bechou.dev/le-traffic/media/icon.png
+Filename: pool/dev.bechou.le_0.2.8~beta1_iphoneos-arm64.deb
+Size: 1901748
+MD5sum: 933a850b5e50fb48052ad7118e5b2e3e
+SHA1: c199112bec0123b967784763473387e12b52d2ae
+SHA256: b9f262e8f8d6ca40998d5384dc434b1d2160e1cd72e3647a4d09c7d7497f1ddb
+
+Package: dev.bechou.le
+Name: Lề
+Description: Tốc độ, biển giới hạn, biển báo và làn đường trên CarPlay, từ VietMap Live, GOFA hoặc Waze: bubble nổi trên mọi màn hình và thẻ trong Google Maps.
+Maintainer: bechou
+Author: bechou
+Section: Tweaks
+Depiction: https://repo.bechou.dev/le-traffic
+Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceloader
+Conflicts: org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
+Replaces: org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
+Architecture: iphoneos-arm64e
+Version: 0.2.8~beta1
+Installed-Size: 5948
+SileoDepiction: https://repo.bechou.dev/le-traffic/depiction.json
+Icon: https://repo.bechou.dev/le-traffic/media/icon.png
+Filename: pool/dev.bechou.le_0.2.8~beta1_iphoneos-arm64e.deb
+Size: 1901644
+MD5sum: 526c06da62f9d00be6f4e8d1ecf139be
+SHA1: 213d49bfdd3739c1b94ba5f1d54ba787516daf35
+SHA256: 07866f434865c0ac3fdaed713c59e9ca7bf9378c6cf1134829b37d24b5b48bdf
+
 Package: dev.bechou.median.direct
 Name: Median
 Version: 1.10.2~beta1
