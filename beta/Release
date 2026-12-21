@@ -7,17 +7,17 @@ Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: Bản thử tweak của bechou cho một nhóm nhỏ, trước khi lên repo.bechou.dev (rootless và roothide).
 MD5Sum:
- 2b6c865f7f4146bf0cf898b8eb7a91e0 4661 Packages
- 5aa7fc73bf28371213fe00574bf5de1f 1491 Packages.gz
- 2ac52de78c9bddf55162ca76afa30591 1798 Packages.bz2
- fe81e31681841ce545bdb7024f6054e4 1508 Packages.xz
+ df928825c5517a50a7bc05eee3a7a141 4661 Packages
+ 90199b7464d5b3184a43ee05c5391c98 1490 Packages.gz
+ 75b12ad713e547d010a6a9ec62cb8e7d 1797 Packages.bz2
+ dedaba330ca682c7bbc6899cb02c019c 1512 Packages.xz
 SHA1:
- 6c788e0a159b8aebe7330622123488fc5aa13b23 4661 Packages
- 37d56a0c21ae5cd8c29a3939fd2f62f2ab3c63df 1491 Packages.gz
- 85305f5d13da35cbb8ca8e9b6e0648aa42e0511f 1798 Packages.bz2
- 15145e54ac30d63b792e036a540c6c0ffabb55f7 1508 Packages.xz
+ a995580b02992a98aff8ef9b51247206eee98471 4661 Packages
+ 6f6beb8e44c9822ff91ad2072318994ca086207e 1490 Packages.gz
+ 2b00f2d47fa83502bb3f99812a95d058757b5651 1797 Packages.bz2
+ 4cd34eaf4ebae22c50f93ecf5839bf0ac4d51766 1512 Packages.xz
 SHA256:
- 0e0eebe347bb217cac2c0e9c9ddd5fe73fb62604a42c15f3ed80e23693c5f9e7 4661 Packages
- fe03045cad47aaa5d09d8a03676a925f079ec66cc8593743697749a735c306e8 1491 Packages.gz
- d30c4da6c788f382d50f13d2d63570a79e9b97bb00519d2c5ef7f7c3008af15e 1798 Packages.bz2
- ec83bedc82810b88003e20bbe50cf1ebfb34366ec09676046c8c3672c92f205a 1508 Packages.xz
+ c30ffaa699d6fb9d338f77a319be7572dbf2f9c17e37fdad687606064617564b 4661 Packages
+ dac44c335244e8a90832973c1e3083fbe6614f22d9c57bf289d6c0617c7892ba 1490 Packages.gz
+ f85a6b570fcbbfb7841d2d5272092960ced0f0fedb611cb4f8eecaf3600cc4d3 1797 Packages.bz2
+ f843db7e918e56a38e3cef0691884c06fe4030c7b7e90e8b67d94dcf3e8618d2 1512 Packages.xz
