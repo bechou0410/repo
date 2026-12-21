@@ -9,15 +9,15 @@ Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceload
 Conflicts: org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
 Replaces: org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
 Architecture: iphoneos-arm64
-Version: 0.2.8~beta3
-Installed-Size: 5980
+Version: 0.2.8~beta4
+Installed-Size: 5984
 SileoDepiction: https://repo.bechou.dev/le-traffic/depiction.json
 Icon: https://repo.bechou.dev/le-traffic/media/icon.png
-Filename: pool/dev.bechou.le_0.2.8~beta3_iphoneos-arm64.deb
-Size: 1916478
-MD5sum: 6b3b17a4f2b27a2d1fbad32ce5656cfe
-SHA1: ade785ab1d9ac7b9a7d82031abf4906111fd2138
-SHA256: d0664cf910775257aa6bdff1b79df047179a11d005ff2e458c5ad41d04323bc9
+Filename: pool/dev.bechou.le_0.2.8~beta4_iphoneos-arm64.deb
+Size: 1919680
+MD5sum: 355f29aa494ab693c43d39045eca5313
+SHA1: 693d0d0223e79fbc80c2247f724156b23675fee0
+SHA256: 4a03b88cfe7a610dbd5834e9ccba5b4f575d44057588997bf115c38da2bdd6b4
 
 Package: dev.bechou.le
 Name: Lề
@@ -30,15 +30,15 @@ Depends: firmware (>= 15.0), firmware (<< 27.0), mobilesubstrate, preferenceload
 Conflicts: org.carwidget.traffic-bubble, org.carwidget.traffic-runtime, com.chou.googlemaps.vietmap
 Replaces: org.carwidget.traffic-bubble, org.carwidget.traffic-runtime
 Architecture: iphoneos-arm64e
-Version: 0.2.8~beta3
-Installed-Size: 5980
+Version: 0.2.8~beta4
+Installed-Size: 5984
 SileoDepiction: https://repo.bechou.dev/le-traffic/depiction.json
 Icon: https://repo.bechou.dev/le-traffic/media/icon.png
-Filename: pool/dev.bechou.le_0.2.8~beta3_iphoneos-arm64e.deb
-Size: 1916396
-MD5sum: bc42af022078206b92957eb045ee33ec
-SHA1: 9be5a8b020c9f7a7448fa33ea1e1c73342dd460c
-SHA256: 613e179591b771bc0ca6c8f6e8a349ad6954a0c70f8c65b22a78804351451b32
+Filename: pool/dev.bechou.le_0.2.8~beta4_iphoneos-arm64e.deb
+Size: 1919594
+MD5sum: b39cb3401150fc42dc45757c0064af82
+SHA1: 1d44ad35609312ae42e853c36c4f444c58b72640
+SHA256: ae500d017862234a5353e2420bab0a31915824b51e8c8f3eec8989bb741660c0
 
 Package: dev.bechou.median.direct
 Name: Median
