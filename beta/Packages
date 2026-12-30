@@ -42,9 +42,9 @@ SHA256: 39459fc24279d3c3738b8b2b83a0631140dab0dbef3900d3006e61a86e553d6b
 
 Package: dev.bechou.median.direct
 Name: Median
-Version: 1.10.2~beta1
+Version: 2.1.3-3
 Architecture: iphoneos-arm64
-Description: CarPlay split-screen workspace with 2 or 3 panes, CarPlay Quick QR (offline Car Wi-Fi, VietQR, SEPA/Tip & Custom QR), iPhone Trackpad & Live Keyboard remote, Le live speed merge, Safe Drive Auto-Focus, custom display DPI scaling, per-car profiles, thermal protection, and privacy mode. Hardware-verified on iOS 18.4-18.6.2 (Dopamine-roothide); other iOS 15+ builds use runtime method audit with automatic safe fallback. Try the 14-day free Pro trial before purchasing. Privacy: activation transmits only a hashed device ID over HTTPS; the raw UDID never leaves your device; no personal data is stored or tracked.
+Description: CarPlay split-screen workspace with 2 or 3 panes, CarPlay Quick QR (offline Car Wi-Fi, VietQR, SEPA/Tip & Custom QR), iPhone Trackpad & Live Keyboard remote, Le live speed merge, Safe Drive Auto-Focus, custom display DPI scaling, per-car profiles, thermal protection, and privacy mode. Hardware-verified on iOS 18.4-18.6.2 (Dopamine-roothide); other iOS 15+ builds use runtime method audit with automatic safe fallback. Try the 14-day free Pro trial before purchasing. Privacy: activation sends a hashed device ID, the app and iOS versions and the app language over HTTPS; the raw UDID never leaves your device.
 Homepage: https://median.bechou.dev
 Icon: https://repo.bechou.dev/assets/median/icon.png
 SileoDepiction: https://repo.bechou.dev/depictions/dev.bechou.median.direct/sileo.json
@@ -53,18 +53,18 @@ Author: bechou
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Conflicts: dev.bechou.median
-Installed-Size: 13876
-Filename: pool/dev.bechou.median.direct_1.10.2~beta1_iphoneos-arm64.deb
-Size: 2809416
-MD5sum: e474fff445ad75f5c287e3f5f960deb5
-SHA1: 002ebb32fa1c6407224625347cec459748c57c94
-SHA256: fff9240b7fbb257179f3986d34682f2c6c328b5d79df04e4901a831b218f9f41
+Installed-Size: 14652
+Filename: pool/dev.bechou.median.direct_2.1.3-3_iphoneos-arm64.deb
+Size: 2890884
+MD5sum: bdfaca3a126b3219dce0a1d96ed0e84c
+SHA1: 916ce5da9b826457630e13d1552b1223290b4e01
+SHA256: c9f9fa5ec0ded6bbc47542d14bca5693b059fafd8915c6ed090c3b69b47c3eb1
 
 Package: dev.bechou.median.direct
 Name: Median
-Version: 1.10.2~beta1
+Version: 2.1.3-3
 Architecture: iphoneos-arm64e
-Description: CarPlay split-screen workspace with 2 or 3 panes, CarPlay Quick QR (offline Car Wi-Fi, VietQR, SEPA/Tip & Custom QR), iPhone Trackpad & Live Keyboard remote, Le live speed merge, Safe Drive Auto-Focus, custom display DPI scaling, per-car profiles, thermal protection, and privacy mode. Hardware-verified on iOS 18.4-18.6.2 (Dopamine-roothide); other iOS 15+ builds use runtime method audit with automatic safe fallback. Try the 14-day free Pro trial before purchasing. Privacy: activation transmits only a hashed device ID over HTTPS; the raw UDID never leaves your device; no personal data is stored or tracked.
+Description: CarPlay split-screen workspace with 2 or 3 panes, CarPlay Quick QR (offline Car Wi-Fi, VietQR, SEPA/Tip & Custom QR), iPhone Trackpad & Live Keyboard remote, Le live speed merge, Safe Drive Auto-Focus, custom display DPI scaling, per-car profiles, thermal protection, and privacy mode. Hardware-verified on iOS 18.4-18.6.2 (Dopamine-roothide); other iOS 15+ builds use runtime method audit with automatic safe fallback. Try the 14-day free Pro trial before purchasing. Privacy: activation sends a hashed device ID, the app and iOS versions and the app language over HTTPS; the raw UDID never leaves your device.
 Homepage: https://median.bechou.dev
 Icon: https://repo.bechou.dev/assets/median/icon.png
 SileoDepiction: https://repo.bechou.dev/depictions/dev.bechou.median.direct/sileo.json
@@ -73,9 +73,9 @@ Author: bechou
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
 Conflicts: dev.bechou.median
-Installed-Size: 13876
-Filename: pool/dev.bechou.median.direct_1.10.2~beta1_iphoneos-arm64e.deb
-Size: 2806144
-MD5sum: 010a4cd6dbc940045c6c4154c87619d0
-SHA1: 787fb8d5c612c9bc0018ab56f5d026d28cd9ffd6
-SHA256: 05fef7419a83071ad7c4d6867183cb0cd12e428d612e169fc9d3cdbcb86a7a56
+Installed-Size: 14652
+Filename: pool/dev.bechou.median.direct_2.1.3-3_iphoneos-arm64e.deb
+Size: 2888796
+MD5sum: f952b4100dc7a135a306594501f986e8
+SHA1: f60f850b5bb85d95bc8b6fc5964ff9b79e17720e
+SHA256: 45cd9006918eb7fb0106d12fb400158f3648671b200e013181789dc7188a8417

@@ -61,18 +61,15 @@
       <p>Để thử cảnh báo cấm dừng, cấm đỗ, chọn VietMap Live và bật Biển báo. Khi nguồn gửi biển, Halo hiển thị khoảng cách tới biển hoặc nhãn “hiệu lực” nếu đã vào đoạn đường cấm.</p>
     </div>
     <div class="trial__now">
-      <h3>Median 1.10.2~beta1</h3>
-      <p>Sửa lỗi ô app iPhone (như YouTube) bị đen trên iOS 15–17. Trước đây Median coi ô là đã hiện ngay khi scene của app vừa bật. Giờ Median chờ chính app báo rằng cửa sổ của nó đã nằm trên màn hình xe. Nếu app đang chạy mà chưa nhận Median, sau 5 giây ô ghi “YouTube cần mở lại để hiện ở đây” thay vì để đen.</p>
-      <p>Trong Cài đặt, dòng “Tắt: iOS này thiếu -[DBApplicationController …]” đổi thành lời thường: “Tắt: iOS này chưa hỗ trợ tính năng này”. Tính năng phụ thuộc vào một tính năng khác đang tắt sẽ ghi “Tắt: cần &lt;tên tính năng đó&gt;”.</p>
-      <p>Bản thử dành cho <strong>Median Direct</strong> (bản cài từ repo.bechou.dev), cả rootless lẫn roothide. Bản này chưa được thử trên iPhone chạy iOS 15 thật, nên rất cần phản hồi của bạn.</p>
+      <h3>Median Direct 2.1.3-3</h3>
+      <p>Bản thử cho rootless và RootHide giúp kiểm tra kết nối khi kích hoạt. Median chờ kết nối trong lúc bạn chọn quyền truy cập mạng nếu iOS hỏi.</p>
     </div>
     <h2>Cách thử Median</h2>
     <ol class="trial__steps">
-      <li>Thêm nguồn này, rồi cập nhật Median. Giữ cả repo.bechou.dev cũng được: Sileo chọn bản mới hơn.</li>
-      <li>Respring sau khi cập nhật, rồi tắt hẳn YouTube trên iPhone (vuốt nó khỏi trình chuyển app).</li>
-      <li>Cắm CarPlay, mở bố cục có YouTube (ví dụ bố cục 3 ô) và xem ô YouTube.</li>
-      <li>Nếu ô vẫn đen, hoặc câu “YouTube cần mở lại để hiện ở đây” vẫn hiện sau khi đã tắt hẳn app và mở lại trang: lúc CarPlay vẫn đang cắm, mở app Median › Cài đặt › Xuất chẩn đoán, rồi gửi tệp cho bechou.</li>
-      <li>Khi 1.10.2 lên repo.bechou.dev, Sileo tự nâng lên bản đó; lúc ấy có thể xóa nguồn này.</li>
+      <li>Thêm nguồn beta trong Sileo, làm mới nguồn rồi cập nhật riêng <strong>Median Direct</strong> lên <strong>2.1.3-3</strong>.</li>
+      <li>Mở Median › Cài đặt › Bản quyền, nhập mã hiện có và chạm Kích hoạt bằng mã. Chọn Tiếp tục, rồi cho phép dùng Wi-Fi nếu iOS hỏi.</li>
+      <li>Nếu vẫn gặp lỗi, chạm Cài đặt cạnh mã lỗi nếu có. Kiểm tra quyền Wi-Fi của Median rồi quay lại kích hoạt lần nữa.</li>
+      <li>Nếu chưa kích hoạt được, chạm Sao chép cạnh mã lỗi và gửi mã lỗi cho bộ phận hỗ trợ. Không gửi mã kích hoạt hoặc mã máy.</li>
     </ol>
   </section>
 </main>
